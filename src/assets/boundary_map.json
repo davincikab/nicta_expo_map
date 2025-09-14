@@ -1,0 +1,1642 @@
+[
+    {
+        "LLG": "Melkoi Rural",
+        "District": "Nakanai District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "West Pomio/Mamusi Rural",
+        "District": "Nakanai District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Central/Inland Pomio",
+        "District": "Nakanai District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Lassul Baining Rural",
+        "District": "Nakanai District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Talasea Rural",
+        "District": "Nakanai District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Gasmata Rural",
+        "District": "Nakanai District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Mosa Rural",
+        "District": "Nakanai District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Hoskins Rural",
+        "District": "Nakanai District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Bialla Rural",
+        "District": "Nakanai District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Ambum Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Wabag Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Porgera Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Maramuni Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Maip Muritaka Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Wage Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Kandep Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Tsak Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Lagaip Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Pilikambi Rural",
+        "District": "Laigap District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Nomad Rural LLG",
+        "District": "Hulia District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Nipa Rural",
+        "District": "Hulia District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Lake Kutubu Rural",
+        "District": "Hulia District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "South Koroba Rural",
+        "District": "Hulia District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Tari Urban",
+        "District": "Hulia District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Hulia Rural",
+        "District": "Hulia District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Hayapuga Rural",
+        "District": "Hulia District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Tebi Rural",
+        "District": "Hulia District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "North Koroba Rural",
+        "District": "Hulia District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Komo Rural",
+        "District": "Hulia District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Lower Wage",
+        "District": "Hulia District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Upper Wage",
+        "District": "Hulia District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Mt Bosavi Rural",
+        "District": "Hulia District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Lakekamu-Tauri Rural",
+        "District": "Wau-Waria District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "Guari Rural",
+        "District": "Wau-Waria District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Kira Rural",
+        "District": "Wau-Waria District",
+        "Province": "Northern (Oro)"
+    },
+    {
+        "LLG": "Salamaua Rural",
+        "District": "Wau-Waria District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Wau Rural",
+        "District": "Wau-Waria District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Waria Rural",
+        "District": "Wau-Waria District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Watut Rural",
+        "District": "Wau-Waria District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Wau/Bulolo Urban",
+        "District": "Wau-Waria District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Kapao Rural",
+        "District": "Wau-Waria District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Tamata Rural",
+        "District": "Popondentta District",
+        "Province": "Northern (Oro)"
+    },
+    {
+        "LLG": "Oro Bay Rural",
+        "District": "Popondentta District",
+        "Province": "Northern (Oro)"
+    },
+    {
+        "LLG": "Afore Rural",
+        "District": "Popondentta District",
+        "Province": "Northern (Oro)"
+    },
+    {
+        "LLG": "Popondetta Urban",
+        "District": "Popondentta District",
+        "Province": "Northern (Oro)"
+    },
+    {
+        "LLG": "Higaturu Rural",
+        "District": "Popondentta District",
+        "Province": "Northern (Oro)"
+    },
+    {
+        "LLG": "Safia Rural",
+        "District": "Popondentta District",
+        "Province": "Northern (Oro)"
+    },
+    {
+        "LLG": "Bamu Rural LLG",
+        "District": "Delta Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Gogodala Rural LLG",
+        "District": "Delta Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Balimo Urban LLG",
+        "District": "Delta Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Oriomo-Bituri Rural LLG",
+        "District": "Delta Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Kiwai Rural LLG",
+        "District": "Delta Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Morehead Rural LLG",
+        "District": "Delta Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "West Kikori Rural",
+        "District": "Delta Fly District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "Olsobip Rural LLG",
+        "District": "Koroba/Kopiago District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Lake Kopiago Rural",
+        "District": "Koroba/Kopiago District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Awi/Pori Rural",
+        "District": "Koroba/Kopiago District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Tagali Rural",
+        "District": "Koroba/Kopiago District",
+        "Province": "Hela"
+    },
+    {
+        "LLG": "Paiela/Hewa Rural",
+        "District": "Koroba/Kopiago District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Tunap/Hustein",
+        "District": "Koroba/Kopiago District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Oksapmin Rural",
+        "District": "Koroba/Kopiago District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Poroma Rural",
+        "District": "Nipa/Kutubu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Nembi Plateau Rural",
+        "District": "Nipa/Kutubu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Erave Rural",
+        "District": "Nipa/Kutubu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Lower Mendi Rural",
+        "District": "Nipa/Kutubu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Aiya Rural",
+        "District": "Nipa/Kutubu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Lai Valley Rural",
+        "District": "Nipa/Kutubu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Karints Rural",
+        "District": "Mendi/Munihu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Upper Mendi Rural",
+        "District": "Mendi/Munihu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Ialibu Basin Rural",
+        "District": "Mendi/Munihu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Mendi Urban",
+        "District": "Mendi/Munihu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Mt Giluwe Rural",
+        "District": "Mendi/Munihu District",
+        "Province": "Western Highlands"
+    },
+    {
+        "LLG": "Kewabi Rural",
+        "District": "Imbonggu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Ialibu Urban",
+        "District": "Imbonggu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Imbongu Rural",
+        "District": "Imbonggu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "East Pangia Rural",
+        "District": "Imbonggu District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Nebilyer Rural",
+        "District": "Imbonggu District",
+        "Province": "Western Highlands"
+    },
+    {
+        "LLG": "Kuare Rural",
+        "District": "Ialibu/Pangia District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Wiru Rural",
+        "District": "Ialibu/Pangia District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "Kagua Rural",
+        "District": "Ialibu/Pangia District",
+        "Province": "Southern Highlands"
+    },
+    {
+        "LLG": "South Waghi Rural",
+        "District": "Ialibu/Pangia District",
+        "Province": "Jiwaka"
+    },
+    {
+        "LLG": "Karimui Rural",
+        "District": "Ialibu/Pangia District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "East Kikori Rural",
+        "District": "Kagua/Erave District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "Lake Murray Rural LLG",
+        "District": "North Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Star Mountains Rural LLG",
+        "District": "North Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Ningerum Rural LLG",
+        "District": "North Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Kiunga Urban LLG",
+        "District": "North Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Kiunga Rural LLG",
+        "District": "North Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Karawari Rural",
+        "District": "Pogera-Paiela District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Kompiam Rural",
+        "District": "Wapenamanda District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Wapenamanda Rural",
+        "District": "Wapenamanda District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Baiyer Rural",
+        "District": "Wapenamanda District",
+        "Province": "Western Highlands"
+    },
+    {
+        "LLG": "Lumusa Rural",
+        "District": "Wapenamanda District",
+        "Province": "Western Highlands"
+    },
+    {
+        "LLG": "Wabag Urban",
+        "District": "Wabag District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Wapi-Yengis Rural",
+        "District": "Kompiam District",
+        "Province": "Enga"
+    },
+    {
+        "LLG": "Kovon",
+        "District": "Kompiam District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Yuat Rural",
+        "District": "Kompiam District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Anglimp Rural",
+        "District": "Dei District",
+        "Province": "Jiwaka"
+    },
+    {
+        "LLG": "Mul Rural",
+        "District": "Dei District",
+        "Province": "Western Highlands"
+    },
+    {
+        "LLG": "Mt Hagen Rural",
+        "District": "Dei District",
+        "Province": "Western Highlands"
+    },
+    {
+        "LLG": "Dei Rural",
+        "District": "Dei District",
+        "Province": "Western Highlands"
+    },
+    {
+        "LLG": "Kotna Rural",
+        "District": "Dei District",
+        "Province": "Western Highlands"
+    },
+    {
+        "LLG": "Jimi Rural",
+        "District": "Dei District",
+        "Province": "Jiwaka"
+    },
+    {
+        "LLG": "North Waghi Rural",
+        "District": "Dei District",
+        "Province": "Jiwaka"
+    },
+    {
+        "LLG": "Kol Rural",
+        "District": "North Waghi District",
+        "Province": "Jiwaka"
+    },
+    {
+        "LLG": "Nondugl Rural",
+        "District": "North Waghi District",
+        "Province": "Jiwaka"
+    },
+    {
+        "LLG": "Upper/Lower Koronigl",
+        "District": "North Waghi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Mt Hagen Urban",
+        "District": "Mt Hagen District",
+        "Province": "Western Highlands"
+    },
+    {
+        "LLG": "Gumine Rural",
+        "District": "Anglimp/South Waghi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Bomai/Gumai Rural",
+        "District": "Anglimp/South Waghi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Kup Rural",
+        "District": "Anglimp/South Waghi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Mitnande Rural",
+        "District": "Jimi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Bundi Rural",
+        "District": "Jimi District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Simbai Rural",
+        "District": "Jimi District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Gama  Rural",
+        "District": "Jimi District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Waiye",
+        "District": "Kerowagi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Mt Digine Rural",
+        "District": "Kerowagi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Gena/Waugla Rural",
+        "District": "Kerowagi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Niglkande Rural",
+        "District": "Kerowagi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Kerowagi Urban",
+        "District": "Kerowagi District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Salt Rural",
+        "District": "Gumine District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Suai Rural",
+        "District": "Gumine District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Yonggomugl Rural",
+        "District": "Gumine District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Baimuru Rural",
+        "District": "Karimui/Nomane District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "Elimbari Rural",
+        "District": "Karimui/Nomane District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Nomane Rural",
+        "District": "Karimui/Nomane District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Unavi Rural",
+        "District": "Karimui/Nomane District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Mt. Michael Rural",
+        "District": "Karimui/Nomane District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "West Okapa Rural",
+        "District": "Karimui/Nomane District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Tabare Rural",
+        "District": "Chuave District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Siane Rural",
+        "District": "Chuave District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Chuave Rural",
+        "District": "Chuave District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Watabung Rural",
+        "District": "Chuave District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Unggai  Rural",
+        "District": "Chuave District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Kundiawa Urban",
+        "District": "Sina Sina Yonggomugl District",
+        "Province": "Chimbu (Simbu)"
+    },
+    {
+        "LLG": "Lower Asaro Rural",
+        "District": "Kundiawa/Gembogl District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Upper Asaro Rural",
+        "District": "Kundiawa/Gembogl District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Yelia Rural",
+        "District": "Okapa District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Lamari Rural",
+        "District": "Okapa District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Fayantina Rural",
+        "District": "Okapa District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Kamano No. 2 Rural",
+        "District": "Okapa District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Gadsup/Tairora Rural",
+        "District": "Okapa District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Yagaria Rural",
+        "District": "Okapa District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "East Okapa Rural",
+        "District": "Okapa District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Lower Benna",
+        "District": "Henganofi District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Upper Bena Rural",
+        "District": "Henganofi District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Dunantina Rural",
+        "District": "Henganofi District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Kafentina Rural",
+        "District": "Henganofi District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Kamano No. 1 Rural",
+        "District": "Henganofi District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Agarabi Rural",
+        "District": "Henganofi District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Mimanalo Rural",
+        "District": "Unggai/Benna District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Gahuku Rural",
+        "District": "Unggai/Benna District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Usino Rural",
+        "District": "Unggai/Benna District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Goroka Urban",
+        "District": "Goroka District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Kainantu Urban",
+        "District": "Kainanatu District",
+        "Province": "Eastern Highlands"
+    },
+    {
+        "LLG": "Umi/Atzera Rural",
+        "District": "Kainanatu District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Onga/Waffa Rural",
+        "District": "Kainanatu District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Ihu Rural",
+        "District": "Obura/Wonenara District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "Kotidanga Rural",
+        "District": "Obura/Wonenara District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "Kome Rural",
+        "District": "Obura/Wonenara District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Yawar Rural",
+        "District": "Middle Ramu District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Almami Rural",
+        "District": "Middle Ramu District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Sumgilbar Rural",
+        "District": "Middle Ramu District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Josephstaal Rural",
+        "District": "Middle Ramu District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Transgogol Rural",
+        "District": "Middle Ramu District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Arabaka Rural",
+        "District": "Middle Ramu District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Marienberg Rural",
+        "District": "Middle Ramu District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Astrolabe Bay Rural",
+        "District": "Usino Bundi District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Naho Rawa Rural",
+        "District": "Usino Bundi District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Daru Urban LLG",
+        "District": "South Fly District",
+        "Province": "Western"
+    },
+    {
+        "LLG": "Central Kerema Rural",
+        "District": "Kikori District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "East Kerema Rural",
+        "District": "Kairuku - Hiri District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "Kairuku Rural",
+        "District": "Kairuku - Hiri District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Mekeo Kuni Rural",
+        "District": "Kairuku - Hiri District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Woitape Rural",
+        "District": "Kairuku - Hiri District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Tapini Rural",
+        "District": "Kairuku - Hiri District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Koiari Rural",
+        "District": "Kairuku - Hiri District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Hiri Rural",
+        "District": "Kairuku - Hiri District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Kokoda Rural",
+        "District": "Goilala District",
+        "Province": "Northern (Oro)"
+    },
+    {
+        "LLG": "Rigo Central Rural",
+        "District": "Rigo District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Aroma Rural",
+        "District": "Rigo District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Rigo Coastal Rural",
+        "District": "Rigo District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Rigo Inland Rural",
+        "District": "Rigo District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Cloudy Bay Rural",
+        "District": "Abau District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Amazon Bay Rural",
+        "District": "Abau District",
+        "Province": "Central"
+    },
+    {
+        "LLG": "Makamaka Rural",
+        "District": "Abau District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Weraura Rural",
+        "District": "Abau District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Daga Rural",
+        "District": "Abau District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Suau Rural",
+        "District": "Abau District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Bwanabwana Rural",
+        "District": "Samarai-Murua District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Murua Rural",
+        "District": "Samarai-Murua District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Louisiade Rural",
+        "District": "Samarai-Murua District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Yaleyemba Rural",
+        "District": "Samarai-Murua District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Huhu Rural",
+        "District": "Samarai-Murua District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Duau Rural",
+        "District": "Esa'ala District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Dobu Rural",
+        "District": "Esa'ala District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "West Ferguson Rural",
+        "District": "Esa'ala District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Kiriwina Rural",
+        "District": "Kiriwina-Goodenough District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Goodenough Isla",
+        "District": "Kiriwina-Goodenough District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Tufi Rural",
+        "District": "Ijivitari District",
+        "Province": "Northern (Oro)"
+    },
+    {
+        "LLG": "Morobe Rural",
+        "District": "Sohe District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Wasu Rural",
+        "District": "Rai Coast District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Yus Rural",
+        "District": "Rai Coast District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Wantoat/Leron Rural",
+        "District": "Rai Coast District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Ambenob Rural",
+        "District": "Rai Coast District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Rai Coast Rural",
+        "District": "Rai Coast District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Nayudo Rural",
+        "District": "Rai Coast District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Madang Urban",
+        "District": "Madang District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Karkar Rural",
+        "District": "Sumkar District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Iabu Rural",
+        "District": "Bogia District",
+        "Province": "Madang"
+    },
+    {
+        "LLG": "Turubu Rural LLG",
+        "District": "Angoram District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Sausso Rural",
+        "District": "Angoram District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Gawi Rural",
+        "District": "Angoram District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Burui/Kunai Rural",
+        "District": "Angoram District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Angoram/Middle Sepik",
+        "District": "Angoram District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Keram Rural",
+        "District": "Angoram District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Boikin/Dagua Rural",
+        "District": "Wewak District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "West Yangoru Rural",
+        "District": "Wewak District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "East Yangoru Rural",
+        "District": "Wewak District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Numbor Rural",
+        "District": "Wewak District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Yamil/Tamaui Rural",
+        "District": "Wewak District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Wewak Islands Rural",
+        "District": "Wewak District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Wewak Urban",
+        "District": "Wewak District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Wewak Rural LLG",
+        "District": "Wewak District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "East Aitape Rural",
+        "District": "Wewak District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Dreikikier Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Albiges/Mablep Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Walsa Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Amanab Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Green River Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "West Wapei Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "East Wapei Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Yangkok Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Namea Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Palmai Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "West Aitape Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Bewani/Wutung Onei Rural",
+        "District": "Aitape/Lumi District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Gawanga Rural",
+        "District": "Ambunti/Drekikier District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Ambunti Rural",
+        "District": "Ambunti/Drekikier District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Bumbita/Muhian Rural",
+        "District": "Ambunti/Drekikier District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "North Wosera Rural",
+        "District": "Ambunti/Drekikier District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Telefomin Rural",
+        "District": "Ambunti/Drekikier District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Yapsie Rural",
+        "District": "Ambunti/Drekikier District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Maimai Wanwan",
+        "District": "Ambunti/Drekikier District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Mawase Rural",
+        "District": "Ambunti/Drekikier District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "South Wosera Rural",
+        "District": "Maprik District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Maprik/Wora Rural",
+        "District": "Maprik District",
+        "Province": "East Sepik"
+    },
+    {
+        "LLG": "Kandrian Inland Rural",
+        "District": "Kandrian/Gloucester District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Gloucester Rural",
+        "District": "Kandrian/Gloucester District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Kandrian Coastal Rural",
+        "District": "Kandrian/Gloucester District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Kove/Kaliai Rural",
+        "District": "Kandrian/Gloucester District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Vunadidir/Toma Rural",
+        "District": "Pomio District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "East Pomio Rural",
+        "District": "Pomio District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Sinivit Rural",
+        "District": "Pomio District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Inland Baining Rural",
+        "District": "Pomio District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Bitapaka Rural",
+        "District": "Pomio District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Kokopo/Vunamami Urban",
+        "District": "Pomio District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Raluana Rural",
+        "District": "Gazelle District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Central Gazelle Rural",
+        "District": "Gazelle District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Livuan/Reimber Rural",
+        "District": "Gazelle District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Balanataman Rural",
+        "District": "Gazelle District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Rabaul Urban",
+        "District": "Rabaul District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Kombiu Rural",
+        "District": "Rabaul District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Watom Island Rual",
+        "District": "Rabaul District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Duke of York Rural",
+        "District": "Kokopo District",
+        "Province": "East New Britain"
+    },
+    {
+        "LLG": "Namatanai Rural",
+        "District": "Namatanai District",
+        "Province": "New Ireland"
+    },
+    {
+        "LLG": "Sentral Niu Ailan Rural",
+        "District": "Namatanai District",
+        "Province": "New Ireland"
+    },
+    {
+        "LLG": "Konoagil Rural",
+        "District": "Namatanai District",
+        "Province": "New Ireland"
+    },
+    {
+        "LLG": "Nimamar Rural",
+        "District": "Namatanai District",
+        "Province": "New Ireland"
+    },
+    {
+        "LLG": "Tanir Rural",
+        "District": "Namatanai District",
+        "Province": "New Ireland"
+    },
+    {
+        "LLG": "Tikana Rural",
+        "District": "Namatanai District",
+        "Province": "New Ireland"
+    },
+    {
+        "LLG": "Tinputz",
+        "District": "North Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Wakunai",
+        "District": "North Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Torokina",
+        "District": "North Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Kunua",
+        "District": "North Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Nissan",
+        "District": "North Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Attols",
+        "District": "North Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Selau/Suir",
+        "District": "North Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Buka",
+        "District": "North Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Bana",
+        "District": "Central Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Buin",
+        "District": "Central Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Arawa",
+        "District": "Central Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Siwai",
+        "District": "South Bougainville District",
+        "Province": "Bougainville"
+    },
+    {
+        "LLG": "Pobuma",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Pomutu/Kurti/Andra",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Tetidu",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Nali Sopat/Penabu",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Rapatona",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Balopa",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Los Negros",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Aua Wuvulu",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Nigoherm",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Bisikani/Soparibeu",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Lelemadih/Bupichupeu",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Lorengau Urban",
+        "District": "Manus District",
+        "Province": "Manus"
+    },
+    {
+        "LLG": "Sialum Rural",
+        "District": "Tawae/Siassi District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Deyamos Rural",
+        "District": "Tawae/Siassi District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Siassi Rural",
+        "District": "Tawae/Siassi District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Burum Kwat",
+        "District": "Tawae/Siassi District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Komba Rural",
+        "District": "Tawae/Siassi District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Selepet Rural",
+        "District": "Tawae/Siassi District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Kotte Rural",
+        "District": "Tawae/Siassi District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Labuta Rural",
+        "District": "Finschafen District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Hube Rural",
+        "District": "Finschafen District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Yabim Mape Rural",
+        "District": "Finschafen District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Finschafen Urban",
+        "District": "Finschafen District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Nabak Rural",
+        "District": "Nawae District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Wain-Erap Rural",
+        "District": "Nawae District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Wampar Rural",
+        "District": "Nawae District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Ahi Rural",
+        "District": "Nawae District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Wapi Rural",
+        "District": "Huon District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Lae Urban",
+        "District": "Huon District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Mumeng Rural",
+        "District": "Huon District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Buang Rural",
+        "District": "Huon District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Kaintiba Rural",
+        "District": "Menyamya District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "Nanima Kariba",
+        "District": "Menyamya District",
+        "Province": "Morobe"
+    },
+    {
+        "LLG": "Lovongai Rural",
+        "District": "Kavieng District",
+        "Province": "New Ireland"
+    },
+    {
+        "LLG": "Murat Rural",
+        "District": "Kavieng District",
+        "Province": "New Ireland"
+    },
+    {
+        "LLG": "Kavieng Urban",
+        "District": "Kavieng District",
+        "Province": "New Ireland"
+    },
+    {
+        "LLG": "Vanimo Urban",
+        "District": "Vanimo/Green River District",
+        "Province": "West Sepik (Sandaun)"
+    },
+    {
+        "LLG": "Kerema Urban",
+        "District": "Kerema District",
+        "Province": "Gulf Province"
+    },
+    {
+        "LLG": "Maramatana Rural",
+        "District": "Alotau District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Alotau Urban",
+        "District": "Alotau District",
+        "Province": "Milne Bay Province"
+    },
+    {
+        "LLG": "Kimbe Urban",
+        "District": "Talasea District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Bali/Witu Rural",
+        "District": "Talasea District",
+        "Province": "West New Britain"
+    },
+    {
+        "LLG": "Moresby North East",
+        "District": "Moresby North East",
+        "Province": "National Capital District"
+    },
+    {
+        "LLG": "Moresby North West",
+        "District": "Moresby North East",
+        "Province": "National Capital District"
+    },
+    {
+        "LLG": "Moresby South",
+        "District": "Moresby North East",
+        "Province": "National Capital District"
+    }
+]
