@@ -2,6 +2,8 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Map, { Layer, Source } from 'react-map-gl/mapbox';
 import * as mapbox from 'mapbox-gl';
 import 'mapbox-gl/dist/mapbox-gl.css';
+import projects from "../assets/projects.json";
+import Autocomplete from './AutoComplete';
 
 const mapboxAccessToken = "pk.eyJ1IjoiZGF1ZGk5NyIsImEiOiJjanJtY3B1bjYwZ3F2NGFvOXZ1a29iMmp6In0.9ZdvuGInodgDk7cv-KlujA";
 
@@ -14,8 +16,16 @@ const coverageColors = {
     "FM":"#882255"
 }
 
+
+
 export default function MapComponent({ isOpen, mapState, updateMapState, activeTab, boundaryMapping, boundaryMappingDist, activeCoverages, updateCoverage }) {
     const mapRef = useRef(null);
+    
+    const projectNames = useMemo(() => {
+        return [
+        ...new Set(projects.features.map(project => project.properties.layer))
+        ];
+    }, []);
 
     const CoverageData = useMemo(() => ({
         "Mobile":{
@@ -41,6 +51,7 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
         activeProvince:null,
         activeDistrict:null,
         activeCoverages:[...Object.keys(CoverageData[activeTab])],
+        activeProjects:[...projectNames]
     });
 
     useEffect(()=> {
@@ -132,8 +143,6 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
             activeLevel: isProvince ? "province" : "district",
             clickedFeature:feature,
             activeBoundary:isProvince ? "Prov" : "Dist",
-            // districts:(isProvince && boundaryMapping[name]) ? boundaryMapping[name]["Dist"] : [],
-            // llgs:boundaryMapping[name] ? boundaryMapping[name]["llg"] : [],
             activeProvince: isProvince ? feature  : (state.activeProvince || null),
             activeDistrict: !isProvince ? (feature || state.activeDistrict) : null
         }));
@@ -143,8 +152,6 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
             activeLevel: isProvince ? "province" : "district",
             clickedFeature:feature,
             activeBoundary:isProvince ? "Prov" : "Dist",
-            // districts:(isProvince && boundaryMapping[name]) ? boundaryMapping[name]["Dist"] : [],
-            // llgs:boundaryMapping[name] ? boundaryMapping[name]["llg"] : [],
             activeProvince: isProvince ? feature  : (mapState.activeProvince || null),
             activeDistrict: !isProvince ? (feature || mapState.activeDistrict) : null
         })
@@ -166,11 +173,17 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
             districts:[],
             activeProvince:null,
             activeDistrict:null,
-            activeCoverages:[...Object.keys(CoverageData[activeTab])]
+            activeCoverages:[...Object.keys(CoverageData[activeTab])],
+            activeProjects:[...projectNames]
         }
         setState({...defaultState});
         updateMapState({...defaultState});
         mapRef.current.flyTo({ center:[144.22, -6.4], zoom:5.5})
+    }
+
+    const onChange = (e) => {
+        const { value } = e.target;
+        setState(prevState => ({ ...prevState, activeProjects: value == "View All" ? [...projectNames] : [value] }));
     }
 
     const { activeBoundary, activeLevel, hoverInfo, activeProvince, activeDistrict, clickedFeature } = state;
@@ -188,6 +201,16 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
         [selectedCounty]
     );
 
+    const projectsFilter = useMemo(() => {
+        return state.activeProjects.length && !state.activeProjects.includes("View All") ? 
+            ['in', 'layer', ...state.activeProjects] : 
+            ["!=", "layer", ""];
+    }, [state.activeProjects]);
+
+    const project_colors = useMemo(() => {
+        return projectColors(projectNames)
+    }, [projectNames]);
+
 
     const filter = useMemo(() => {
         let fieldName = activeLevel == "province" ? 'PROVNAME' : "DISTNAME";
@@ -204,14 +227,17 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
     }, [activeProvince, boundaryMapping]);
 
     const llgs = useMemo(() => {
+        // console.log(activeDistrict, boundaryMappingDist);
         return activeDistrict ? boundaryMappingDist[activeDistrict.properties.Name]['llg'] : [];
     }, [activeDistrict, boundaryMappingDist]);
 
     // const provinceFilter = use
+    
     const districtsFilter = useMemo(() => {
         return districts.length ? ['in', 'Name', ...districts] : ["!=", "Name", ""]
     }, [districts]);
 
+    // console.log(llgs);
     const llgFilter = useMemo(() => {
         return llgs.length ? ['in', 'Name', ...llgs] : ["!=", "Name", ""]
     }, [llgs]);
@@ -221,10 +247,13 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
         if(mapRef.current) {
             if(!mapRef.current.loaded()) return;
 
-            mapRef.current.moveLayer("district-layer");
-            mapRef.current.moveLayer("district-layer-line");
-
+            if(mapRef.current.getLayer("district-layer-line")) {
+                mapRef.current.moveLayer("district-layer");
+                mapRef.current.moveLayer("district-layer-line");
+            }
+            
             if(!mapRef.current.getLayer("llg-layer")) return;
+
             mapRef.current.moveLayer("llg-layer");
             mapRef.current.moveLayer("llg-layer-line");
 
@@ -241,14 +270,105 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
                 
             </div>
 
-            <div className="absolute z-4 rounded-lg top-0 left-56 m-4">
+            <div className="absolute z-4 rounded-lg top-0 right-24 m-4">
                 <button className="p-2 bg-white text-black shadow-md rounded-lg" onClick={resetMap}>
                     Reset Map
                 </button>
             </div>
            
 
-            <div className="layer-control absolute z-4 p-4 rounded-lg top-0 left-0 m-4 bg-white shadow-md">
+            <div className="search-control absolute z-8 p-2 rounded-lg top-0 left-0 m-4 bg-white shadow-md border-1 border-[#ddd]">
+                <input 
+                    type="text" 
+                    className='hidden border-2 px-1 border-[#ddd] text-black rounded-md focus:outline-none focus:ring-1 focus:ring-gray-600' 
+                    placeholder='Search province, district or llg...'
+                />
+
+                <Autocomplete 
+                    itemClassName='z-'
+                    onSelect={(data, query) => {
+                        console.log(data, query);
+                        // let bbox = createBoundary(data);
+                        // mapRef.current.fitBounds(bbox, { padding:40 });
+                        // set search text
+                        // setQuery(query);
+                        // set selected province or district or llg
+                        let isProvince = data.matchType == "Province";
+                        let isDistrict = data.matchType == "District";
+                        let isLlg = data.matchType == "LLG";
+
+                        const map = mapRef.current.getMap();
+                        if(isProvince || isDistrict) {
+                            let feature = { properties:{ Name: data[isProvince ? "Province" : "District"] } };
+                            const { x, y} = data;
+                            map.flyTo({ center:[x,y], zoom: isDistrict ? 8.5: 6.5});
+
+                            setState(prevState => ({ 
+                                ...prevState, 
+                                activeLevel: isProvince ? "province" : "district",
+                                clickedFeature:feature,
+                                activeBoundary:isProvince ? "Prov" : "Dist",
+                                activeProvince: { properties:{ Name: data.Province }},
+                                activeDistrict: { properties:{ Name: data.District }}
+                            }));
+
+                            updateMapState({
+                                ...mapState,
+                                activeLevel: isProvince ? "province" : "district",
+                                clickedFeature:feature,
+                                activeBoundary:isProvince ? "Prov" : "Dist",
+                                activeProvince: { properties:{ Name: data.Province }},
+                                activeDistrict: { properties:{ Name: data.District }}
+                            })
+                        } else {
+                            const { x, y} = data;
+                            map.flyTo({ center:[x,y], zoom:9.5});
+
+                            setState(prevState => ({
+                                ...prevState,
+                                activeLevel: "district",
+                                clickedFeature:{ properties:{ Name: data.District }},
+                                activeBoundary:"Dist",
+                                activeProvince: { properties:{ Name: data.Province }},
+                                activeDistrict: { properties:{ Name: data.District }}
+                            }));
+
+                            updateMapState({
+                                ...mapState,
+                                activeLevel: "district",
+                                clickedFeature:{ properties:{ Name: data.District }   },
+                                activeBoundary:"Dist",
+                                activeProvince: { properties:{ Name: data.Province }},
+                                activeDistrict: { properties:{ Name: data.District }}
+                            });
+
+
+                        }
+
+
+
+                        // let bbox = createBoundary(data);
+                        // mapRef.current.fitBounds(bbox, { padding:40 });
+                        // setState(prevState => ({
+                        //     ...prevState,
+                        //     activeLevel: isProvince ? "province" : isDistrict ? "district" : "llg",
+                        //     clickedFeature:data,
+                        //     activeBoundary:isProvince ? "Prov" : isDistrict ? "Dist" : "llg",
+                        //     activeProvince: isProvince ? data  : (isDistrict ? boundaryMapping[data.District] ? boundaryMapping[data.District]['Prov'] : null : (isLlg && boundaryMappingDist[data.LLG] ? boundaryMappingDist[data.LLG]['Prov'] : null)),
+                        //     activeDistrict: isDistrict ? data : (isLlg && boundaryMappingDist[data.LLG] ? boundaryMappingDist[data.LLG]['Dist'] : null)
+                        // }));
+
+                        // zoom to llg or dist or province
+                    }}
+                    renderItem={(item) => {
+                        return (<div key={item.LLG} className='text-black'>
+                            {item.matchType == "Province" ? item.Province : item.matchType == "LLG" ? item.LLG : item.District} {item.matchType}
+                        </div>)
+                    }}
+                />
+            </div>
+
+            <div className="layer-control absolute z-4 p-4 rounded-lg top-18 left-0 m-4 bg-white shadow-md border-1 border-[#ddd]">
 
                 {
                     Object.keys(regions).filter(boundary => boundary == activeBoundary).map(region => {
@@ -301,7 +421,20 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
                 
 
                 
+                <div className="projects-list text-black mt-4 overflow-y-auto text-left">
+                    <div className="">Projects</div>
 
+                    <select onChange={onChange} className="text-sm px-2 py-1 border border-gray-200 rounded-md focus:outline-none w-full">
+                        <option value="View All">View All</option>
+                        {   
+                            projectNames.map((project, i) => (
+                                <option key={i} value={project}>
+                                    {project.split("_").join(" ")}
+                                </option>                                
+                            ))
+                        }
+                    </select>
+                </div>
             </div>
 
             <Map
@@ -319,6 +452,20 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
                 onMouseMove={onHover}
                 onClick={onClick}
             >
+                <Source type='geojson' data={projects} > 
+                    <Layer 
+                        type='circle'   
+                        id="projects-layer" 
+                        paint={{
+                            'circle-radius':4,  
+                            'circle-color': project_colors,
+                            'circle-stroke-color':'#222',
+                            'circle-stroke-width':1,
+                            'circle-opacity':0.8
+                        }} 
+                        filter={projectsFilter}
+                    />
+                </Source>
 
                 {
                     Object.keys(CoverageData[activeTab]).map(entry => {
@@ -432,8 +579,26 @@ const SourceLayer = ({ urls, id, visible, filter, beforeId }) => {
     );
 }
 
+const projectColors = (projectNames) => {
+    let colors = [
+        '#5F4690', '#1D6996', '#38A6A5', '#0F8554', '#73AF48', '#EDAD08', 
+        '#E17C05', '#CC503E', '#94346E', '#6F4070', '#994E95', '#666666',
+        '#b15928'
+    ];
 
+    const colorsC = projectNames.reduce((a,b,i) => {
+        a = [...a, b, colors[i]];
 
+        return a;
+    }, []);
+
+    return [
+        'match',
+        ['get', 'layer'],
+        ...colorsC,
+        '#000'
+    ]
+}
 
 const llgStyle = {
     id:'llg-fill',

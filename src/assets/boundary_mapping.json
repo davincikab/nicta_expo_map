@@ -10,8 +10,11 @@
         "Totpop2021_count": 71,
         "Totpop2021_sum": 20908.91395,
         "LLG": "Afore Rural",
+        "ADM3_EN_2": "Afore Rural LLG",
         "District": "Ijivitari District",
-        "Province": "Northern (Oro)"
+        "Province": "Northern (Oro)",
+        "x": 148.2684135,
+        "y": -9.255510698
     },
     {
         "Shape_Area": 624989777.8,
@@ -24,8 +27,11 @@
         "Totpop2021_count": 79,
         "Totpop2021_sum": 29529.66601,
         "LLG": "Agarabi Rural",
+        "ADM3_EN_2": "Agarabi Rural LLG",
         "District": "Kainanatu District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.911011,
+        "y": -6.165892041
     },
     {
         "Shape_Area": 87468282.74,
@@ -38,8 +44,11 @@
         "Totpop2021_count": 57,
         "Totpop2021_sum": 114072,
         "LLG": "Ahi Rural",
+        "ADM3_EN_2": "Ahi Rural LLG",
         "District": "Lae District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.0261306,
+        "y": -6.680193847
     },
     {
         "Shape_Area": 358140959.4,
@@ -52,8 +61,11 @@
         "Totpop2021_count": 143,
         "Totpop2021_sum": 49660.79817,
         "LLG": "Aiya Rural",
+        "ADM3_EN_2": "Aiya Rural LLG",
         "District": "Kagua/Erave District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.7256233,
+        "y": -6.344183027
     },
     {
         "Shape_Area": 181574668.7,
@@ -66,8 +78,11 @@
         "Totpop2021_count": 41,
         "Totpop2021_sum": 20401,
         "LLG": "Albiges/Mablep Rural",
+        "ADM3_EN_2": "Albiges/Mablep Rural LLG",
         "District": "Maprik District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 142.9638866,
+        "y": -3.561553234
     },
     {
         "Shape_Area": 1400365041,
@@ -80,8 +95,11 @@
         "Totpop2021_count": 90,
         "Totpop2021_sum": 47731,
         "LLG": "Almami Rural",
+        "ADM3_EN_2": "Almami Rural LLG",
         "District": "Bogia District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.1886204,
+        "y": -4.507560154
     },
     {
         "Shape_Area": 3570113.985,
@@ -94,8 +112,11 @@
         "Totpop2021_count": 23,
         "Totpop2021_sum": 17109,
         "LLG": "Alotau Urban",
+        "ADM3_EN_2": "Alotau Urban LLG",
         "District": "Alotau District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 150.446444,
+        "y": -10.30515319
     },
     {
         "Shape_Area": 2499211846,
@@ -108,8 +129,11 @@
         "Totpop2021_count": 75,
         "Totpop2021_sum": 18766,
         "LLG": "Amanab Rural",
+        "ADM3_EN_2": "Amanab Rural LLG",
         "District": "Vanimo/Green River District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.3797739,
+        "y": -3.51663438
     },
     {
         "Shape_Area": 3444189818,
@@ -122,8 +146,11 @@
         "Totpop2021_count": 62,
         "Totpop2021_sum": 13464,
         "LLG": "Amazon Bay Rural",
+        "ADM3_EN_2": "Amazon Bay Rural LLG",
         "District": "Abau District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 149.2858212,
+        "y": -10.08276816
     },
     {
         "Shape_Area": 833256121.2,
@@ -136,8 +163,11 @@
         "Totpop2021_count": 142,
         "Totpop2021_sum": 107457,
         "LLG": "Ambenob Rural",
+        "ADM3_EN_2": "Ambenob Rural LLG",
         "District": "Madang District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.6852766,
+        "y": -5.158662607
     },
     {
         "Shape_Area": 278454274.8,
@@ -150,8 +180,11 @@
         "Totpop2021_count": 74,
         "Totpop2021_sum": 41894.39674,
         "LLG": "Ambum Rural",
+        "ADM3_EN_2": "Ambum Rural LLG",
         "District": "Kompiam District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.6649416,
+        "y": -5.384709814
     },
     {
         "Shape_Area": 3499589333,
@@ -164,8 +197,11 @@
         "Totpop2021_count": 75,
         "Totpop2021_sum": 27003,
         "LLG": "Ambunti Rural",
+        "ADM3_EN_2": "Ambunti Rural LLG",
         "District": "Ambunti/Drekikier District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 142.5644687,
+        "y": -4.164713088
     },
     {
         "Shape_Area": 514668085.1,
@@ -178,8 +214,11 @@
         "Totpop2021_count": 139,
         "Totpop2021_sum": 97009,
         "LLG": "Anglimp Rural",
+        "ADM3_EN_2": "Anglimp Rural LLG",
         "District": "Anglimp/South Waghi District",
-        "Province": "Jiwaka"
+        "Province": "Jiwaka",
+        "x": 144.3933946,
+        "y": -5.899365568
     },
     {
         "Shape_Area": 2657642220,
@@ -192,8 +231,11 @@
         "Totpop2021_count": 53,
         "Totpop2021_sum": 38867,
         "LLG": "Angoram/Middle Sepik",
+        "ADM3_EN_2": "Angoram/Middle Sepik LLG",
         "District": "Angoram District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.6574602,
+        "y": -4.145391749
     },
     {
         "Shape_Area": 2868730463,
@@ -206,8 +248,11 @@
         "Totpop2021_count": 114,
         "Totpop2021_sum": 47239,
         "LLG": "Arabaka Rural",
+        "ADM3_EN_2": "Arabaka Rural LLG",
         "District": "Middle Ramu District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 144.6374075,
+        "y": -4.873486926
     },
     {
         "Shape_Area": 1845669750,
@@ -220,8 +265,11 @@
         "Totpop2021_count": 189,
         "Totpop2021_sum": 160276,
         "LLG": "Arawa",
+        "ADM3_EN_2": "Arawa LLG",
         "District": "Central Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 155.5335284,
+        "y": -6.299653239
     },
     {
         "Shape_Area": 1472416738,
@@ -234,8 +282,11 @@
         "Totpop2021_count": 50,
         "Totpop2021_sum": 29612,
         "LLG": "Aroma Rural",
+        "ADM3_EN_2": "Aroma Rural LLG",
         "District": "Abau District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 148.2432738,
+        "y": -9.960927148
     },
     {
         "Shape_Area": 1689949961,
@@ -248,8 +299,11 @@
         "Totpop2021_count": 58,
         "Totpop2021_sum": 39226,
         "LLG": "Astrolabe Bay Rural",
+        "ADM3_EN_2": "Astrolabe Bay Rural LLG",
         "District": "Rai Coast District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.7910733,
+        "y": -5.591364917
     },
     {
         "Shape_Area": 18423199.14,
@@ -262,8 +316,11 @@
         "Totpop2021_count": 12,
         "Totpop2021_sum": 2828,
         "LLG": "Attols",
+        "ADM3_EN_2": "Attols LLG",
         "District": "North Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 157.4732788,
+        "y": -4.234163001
     },
     {
         "Shape_Area": 18907455.49,
@@ -276,8 +333,11 @@
         "Totpop2021_count": 7,
         "Totpop2021_sum": 1227,
         "LLG": "Aua Wuvulu",
+        "ADM3_EN_2": "Aua Wuvulu LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 142.9142918,
+        "y": -1.654133524
     },
     {
         "Shape_Area": 617121575.4,
@@ -290,8 +350,11 @@
         "Totpop2021_count": 90,
         "Totpop2021_sum": 36814,
         "LLG": "Awi/Pori Rural",
+        "ADM3_EN_2": "Awi/Pori Rural LLG",
         "District": "Koroba/Kopiago District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 142.6868946,
+        "y": -5.498346034
     },
     {
         "Shape_Area": 7368298023,
@@ -304,8 +367,11 @@
         "Totpop2021_count": 43,
         "Totpop2021_sum": 15727,
         "LLG": "Baimuru Rural",
+        "ADM3_EN_2": "Baimuru Rural LLG",
         "District": "Kikori District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 145.0847293,
+        "y": -7.255402547
     },
     {
         "Shape_Area": 915432733.4,
@@ -318,8 +384,11 @@
         "Totpop2021_count": 63,
         "Totpop2021_sum": 70430,
         "LLG": "Baiyer Rural",
+        "ADM3_EN_2": "Baiyer Rural LLG",
         "District": "Mul/Baiyer District",
-        "Province": "Western Highlands"
+        "Province": "Western Highlands",
+        "x": 144.1916314,
+        "y": -5.462667866
     },
     {
         "Shape_Area": 51968477.57,
@@ -332,8 +401,11 @@
         "Totpop2021_count": 22,
         "Totpop2021_sum": 36933,
         "LLG": "Balanataman Rural",
+        "ADM3_EN_2": "Balanataman Rural LLG",
         "District": "Rabaul District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.1505394,
+        "y": -4.207468953
     },
     {
         "Shape_Area": 95570074.77,
@@ -346,8 +418,11 @@
         "Totpop2021_count": 38,
         "Totpop2021_sum": 21414,
         "LLG": "Bali/Witu Rural",
+        "ADM3_EN_2": "Bali/Witu Rural LLG",
         "District": "Talasea District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 149.3590456,
+        "y": -4.745826808
     },
     {
         "Shape_Area": 2450317.178,
@@ -360,8 +435,11 @@
         "Totpop2021_count": 6,
         "Totpop2021_sum": 10289,
         "LLG": "Balimo Urban LLG",
+        "ADM3_EN_2": "Balimo Urban LLG",
         "District": "Middle Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 142.9566567,
+        "y": -8.038708687
     },
     {
         "Shape_Area": 45066528.48,
@@ -374,8 +452,11 @@
         "Totpop2021_count": 15,
         "Totpop2021_sum": 3079,
         "LLG": "Balopa",
+        "ADM3_EN_2": "Balopa LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 147.328079,
+        "y": -2.446862029
     },
     {
         "Shape_Area": 9936286142,
@@ -388,8 +469,11 @@
         "Totpop2021_count": 54,
         "Totpop2021_sum": 20294.35427,
         "LLG": "Bamu Rural LLG",
+        "ADM3_EN_2": "Bamu Rural LLG",
         "District": "Delta Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 143.1415785,
+        "y": -7.538376917
     },
     {
         "Shape_Area": 460729027.7,
@@ -402,8 +486,11 @@
         "Totpop2021_count": 90,
         "Totpop2021_sum": 78808,
         "LLG": "Bana",
+        "ADM3_EN_2": "Bana LLG",
         "District": "South Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 155.4068,
+        "y": -6.471662247
     },
     {
         "Shape_Area": 3913560636,
@@ -416,8 +503,11 @@
         "Totpop2021_count": 62,
         "Totpop2021_sum": 36200,
         "LLG": "Bewani/Wutung Onei Rural",
+        "ADM3_EN_2": "Bewani/Wutung Onei Rural LLG",
         "District": "Vanimo/Green River District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.340834,
+        "y": -2.926370782
     },
     {
         "Shape_Area": 2574169996,
@@ -430,8 +520,11 @@
         "Totpop2021_count": 101,
         "Totpop2021_sum": 80504,
         "LLG": "Bialla Rural",
+        "ADM3_EN_2": "Bialla Rural LLG",
         "District": "Nakanai District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 151.0319666,
+        "y": -5.383264903
     },
     {
         "Shape_Area": 273194875.5,
@@ -444,8 +537,11 @@
         "Totpop2021_count": 16,
         "Totpop2021_sum": 7039,
         "LLG": "Bisikani/Soparibeu",
+        "ADM3_EN_2": "Bisikani/Soparibeu LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 146.6175676,
+        "y": -2.075100296
     },
     {
         "Shape_Area": 163665651.9,
@@ -458,8 +554,11 @@
         "Totpop2021_count": 49,
         "Totpop2021_sum": 33230,
         "LLG": "Bitapaka Rural",
+        "ADM3_EN_2": "Bitapaka Rural LLG",
         "District": "Kokopo District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.3262118,
+        "y": -4.413937192
     },
     {
         "Shape_Area": 964082874.1,
@@ -472,8 +571,11 @@
         "Totpop2021_count": 66,
         "Totpop2021_sum": 22349,
         "LLG": "Boikin/Dagua Rural",
+        "ADM3_EN_2": "Boikin/Dagua Rural LLG",
         "District": "Wewak District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.2977764,
+        "y": -3.488196512
     },
     {
         "Shape_Area": 294531272.3,
@@ -486,8 +588,11 @@
         "Totpop2021_count": 41,
         "Totpop2021_sum": 12373,
         "LLG": "Bomai/Gumai Rural",
+        "ADM3_EN_2": "Bomai/Gumai Rural LLG",
         "District": "Gumine District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.8122708,
+        "y": -6.152605693
     },
     {
         "Shape_Area": 557221588.7,
@@ -500,8 +605,11 @@
         "Totpop2021_count": 28,
         "Totpop2021_sum": 13210,
         "LLG": "Buang Rural",
+        "ADM3_EN_2": "Buang Rural LLG",
         "District": "Bulolo District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.769641,
+        "y": -6.91158824
     },
     {
         "Shape_Area": 1439612217,
@@ -514,8 +622,11 @@
         "Totpop2021_count": 111,
         "Totpop2021_sum": 93583,
         "LLG": "Buin",
+        "ADM3_EN_2": "Buin LLG",
         "District": "South Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 155.7268588,
+        "y": -6.675431461
     },
     {
         "Shape_Area": 611888092,
@@ -528,8 +639,11 @@
         "Totpop2021_count": 58,
         "Totpop2021_sum": 96375,
         "LLG": "Buka",
+        "ADM3_EN_2": "Buka LLG",
         "District": "North Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 154.6251907,
+        "y": -5.220315913
     },
     {
         "Shape_Area": 165535903,
@@ -542,8 +656,11 @@
         "Totpop2021_count": 40,
         "Totpop2021_sum": 24045,
         "LLG": "Bumbita/Muhian Rural",
+        "ADM3_EN_2": "Bumbita/Muhian Rural LLG",
         "District": "Maprik District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 142.902914,
+        "y": -3.654283522
     },
     {
         "Shape_Area": 2343604943,
@@ -556,8 +673,11 @@
         "Totpop2021_count": 62,
         "Totpop2021_sum": 26524,
         "LLG": "Bundi Rural",
+        "ADM3_EN_2": "Bundi Rural LLG",
         "District": "Usino Bundi District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.1794583,
+        "y": -5.669194203
     },
     {
         "Shape_Area": 845719446.7,
@@ -570,8 +690,11 @@
         "Totpop2021_count": 42,
         "Totpop2021_sum": 20197,
         "LLG": "Burui/Kunai Rural",
+        "ADM3_EN_2": "Burui/Kunai Rural LLG",
         "District": "Wosera Gawi District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.1210555,
+        "y": -3.99498507
     },
     {
         "Shape_Area": 1029970975,
@@ -584,8 +707,11 @@
         "Totpop2021_count": 54,
         "Totpop2021_sum": 12061.55598,
         "LLG": "Hube Rural",
+        "ADM3_EN_2": "Burum Kwat LLG",
         "District": "Finschafen District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.3619973,
+        "y": -6.514202477
     },
     {
         "Shape_Area": 409084034.4,
@@ -598,8 +724,11 @@
         "Totpop2021_count": 35,
         "Totpop2021_sum": 20658,
         "LLG": "Bwanabwana Rural",
+        "ADM3_EN_2": "Bwanabwana Rural LLG",
         "District": "Samarai-Murua District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 150.829363,
+        "y": -10.60180171
     },
     {
         "Shape_Area": 134120025.6,
@@ -612,8 +741,11 @@
         "Totpop2021_count": 31,
         "Totpop2021_sum": 45639,
         "LLG": "Central Gazelle Rural",
+        "ADM3_EN_2": "Central Gazelle Rural LLG",
         "District": "Gazelle District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.0801727,
+        "y": -4.314741639
     },
     {
         "Shape_Area": 1099831781,
@@ -626,8 +758,11 @@
         "Totpop2021_count": 47,
         "Totpop2021_sum": 26705,
         "LLG": "Central Kerema Rural",
+        "ADM3_EN_2": "Central Kerema Rural LLG",
         "District": "Kerema District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 145.9241054,
+        "y": -7.915079452
     },
     {
         "Shape_Area": 4316371456,
@@ -640,8 +775,11 @@
         "Totpop2021_count": 98,
         "Totpop2021_sum": 26014,
         "LLG": "Central/Inland Pomio",
+        "ADM3_EN_2": "Central/Inland Pomio LLG",
         "District": "Pomio District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 151.5319454,
+        "y": -5.309177318
     },
     {
         "Shape_Area": 143534768.9,
@@ -654,8 +792,11 @@
         "Totpop2021_count": 50,
         "Totpop2021_sum": 24856,
         "LLG": "Chuave Rural",
+        "ADM3_EN_2": "Chuave Rural LLG",
         "District": "Chuave District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 145.1057029,
+        "y": -6.116955405
     },
     {
         "Shape_Area": 2149715586,
@@ -668,8 +809,11 @@
         "Totpop2021_count": 56,
         "Totpop2021_sum": 14466,
         "LLG": "Cloudy Bay Rural",
+        "ADM3_EN_2": "Cloudy Bay Rural LLG",
         "District": "Abau District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 148.6688888,
+        "y": -10.0527735
     },
     {
         "Shape_Area": 640037698.4,
@@ -682,8 +826,11 @@
         "Totpop2021_count": 31,
         "Totpop2021_sum": 12132,
         "LLG": "Daga Rural",
+        "ADM3_EN_2": "Daga Rural LLG",
         "District": "Alotau District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 149.4721751,
+        "y": -9.891990158
     },
     {
         "Shape_Area": 19591969.04,
@@ -696,8 +843,11 @@
         "Totpop2021_count": 32,
         "Totpop2021_sum": 19397,
         "LLG": "Daru Urban LLG",
+        "ADM3_EN_2": "Daru Urban LLG",
         "District": "South Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 143.2070435,
+        "y": -9.083031525
     },
     {
         "Shape_Area": 278630012.4,
@@ -710,8 +860,11 @@
         "Totpop2021_count": 118,
         "Totpop2021_sum": 53868.51395,
         "LLG": "Dei Rural",
+        "ADM3_EN_2": "Dei Rural LLG",
         "District": "Dei District",
-        "Province": "Western Highlands"
+        "Province": "Western Highlands",
+        "x": 144.2889496,
+        "y": -5.683546096
     },
     {
         "Shape_Area": 827751340.6,
@@ -724,8 +877,11 @@
         "Totpop2021_count": 64,
         "Totpop2021_sum": 17843,
         "LLG": "Deyamos Rural",
+        "ADM3_EN_2": "Deyamos Rural LLG",
         "District": "Kabwum District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.0101537,
+        "y": -6.156391627
     },
     {
         "Shape_Area": 902799435,
@@ -738,8 +894,11 @@
         "Totpop2021_count": 40,
         "Totpop2021_sum": 61274,
         "LLG": "Dobu Rural",
+        "ADM3_EN_2": "Dobu Rural LLG",
         "District": "Esa'ala District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 150.8232866,
+        "y": -9.633151836
     },
     {
         "Shape_Area": 653279520.4,
@@ -752,8 +911,11 @@
         "Totpop2021_count": 111,
         "Totpop2021_sum": 36668,
         "LLG": "Dreikikier Rural",
+        "ADM3_EN_2": "Dreikikier Rural LLG",
         "District": "Ambunti/Drekikier District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 142.7498895,
+        "y": -3.545741381
     },
     {
         "Shape_Area": 660532324.7,
@@ -766,8 +928,11 @@
         "Totpop2021_count": 30,
         "Totpop2021_sum": 34740,
         "LLG": "Duau Rural",
+        "ADM3_EN_2": "Duau Rural LLG",
         "District": "Esa'ala District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 151.1147044,
+        "y": -10.03639666
     },
     {
         "Shape_Area": 64252210.62,
@@ -780,8 +945,11 @@
         "Totpop2021_count": 24,
         "Totpop2021_sum": 19948,
         "LLG": "Duke of York Rural",
+        "ADM3_EN_2": "Duke of York Rural LLG",
         "District": "Kokopo District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.4493044,
+        "y": -4.175696724
     },
     {
         "Shape_Area": 508179723,
@@ -794,8 +962,11 @@
         "Totpop2021_count": 198,
         "Totpop2021_sum": 39806.75854,
         "LLG": "Dunantina Rural",
+        "ADM3_EN_2": "Dunantina Rural LLG",
         "District": "Henganofi District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.6973099,
+        "y": -6.100853004
     },
     {
         "Shape_Area": 2135679781,
@@ -808,8 +979,11 @@
         "Totpop2021_count": 78,
         "Totpop2021_sum": 54714,
         "LLG": "East Aitape Rural",
+        "ADM3_EN_2": "East Aitape Rural LLG",
         "District": "Aitape/Lumi District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 142.5727912,
+        "y": -3.331778532
     },
     {
         "Shape_Area": 577953310.2,
@@ -822,8 +996,11 @@
         "Totpop2021_count": 33,
         "Totpop2021_sum": 19634,
         "LLG": "East Kerema Rural",
+        "ADM3_EN_2": "East Kerema Rural LLG",
         "District": "Kerema District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 146.3052675,
+        "y": -8.321325462
     },
     {
         "Shape_Area": 5546095774,
@@ -836,8 +1013,11 @@
         "Totpop2021_count": 49,
         "Totpop2021_sum": 19129,
         "LLG": "East Kikori Rural",
+        "ADM3_EN_2": "East Kikori Rural LLG",
         "District": "Kikori District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 144.4887228,
+        "y": -7.126954343
     },
     {
         "Shape_Area": 1287917938,
@@ -850,8 +1030,11 @@
         "Totpop2021_count": 113,
         "Totpop2021_sum": 29966.9263,
         "LLG": "East Okapa Rural",
+        "ADM3_EN_2": "East Okapa Rural LLG",
         "District": "Okapa District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.5965221,
+        "y": -6.635978919
     },
     {
         "Shape_Area": 903803536.9,
@@ -864,8 +1047,11 @@
         "Totpop2021_count": 85,
         "Totpop2021_sum": 29205,
         "LLG": "East Pangia Rural",
+        "ADM3_EN_2": "East Pangia Rural LLG",
         "District": "Ialibu/Pangia District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 144.2235303,
+        "y": -6.315111867
     },
     {
         "Shape_Area": 1514622823,
@@ -878,8 +1064,11 @@
         "Totpop2021_count": 30,
         "Totpop2021_sum": 8707,
         "LLG": "East Pomio Rural",
+        "ADM3_EN_2": "East Pomio Rural LLG",
         "District": "Pomio District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 151.9184353,
+        "y": -5.174510709
     },
     {
         "Shape_Area": 828797022.3,
@@ -892,8 +1081,11 @@
         "Totpop2021_count": 53,
         "Totpop2021_sum": 16956,
         "LLG": "East Wapei Rural",
+        "ADM3_EN_2": "East Wapei Rural LLG",
         "District": "Aitape/Lumi District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.9220364,
+        "y": -3.593904787
     },
     {
         "Shape_Area": 775128509.9,
@@ -906,8 +1098,11 @@
         "Totpop2021_count": 49,
         "Totpop2021_sum": 22909,
         "LLG": "East Yangoru Rural",
+        "ADM3_EN_2": "East Yangoru Rural LLG",
         "District": "Yangoru Saussia District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.297491,
+        "y": -3.800033506
     },
     {
         "Shape_Area": 222619783.7,
@@ -920,8 +1115,11 @@
         "Totpop2021_count": 65,
         "Totpop2021_sum": 18574.90376,
         "LLG": "Elimbari Rural",
+        "ADM3_EN_2": "Elimbari Rural LLG",
         "District": "Chuave District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 145.1294973,
+        "y": -6.256415245
     },
     {
         "Shape_Area": 2429995735,
@@ -934,8 +1132,11 @@
         "Totpop2021_count": 104,
         "Totpop2021_sum": 23814,
         "LLG": "Erave Rural",
+        "ADM3_EN_2": "Erave Rural LLG",
         "District": "Kagua/Erave District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 144.0715508,
+        "y": -6.677244593
     },
     {
         "Shape_Area": 252860266,
@@ -948,8 +1149,11 @@
         "Totpop2021_count": 138,
         "Totpop2021_sum": 27210.93622,
         "LLG": "Fayantina Rural",
+        "ADM3_EN_2": "Fayantina Rural LLG",
         "District": "Henganofi District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.5427264,
+        "y": -6.331620675
     },
     {
         "Shape_Area": 18845809.03,
@@ -962,8 +1166,11 @@
         "Totpop2021_count": 9,
         "Totpop2021_sum": 5746.906132,
         "LLG": "Finschafen Urban",
+        "ADM3_EN_2": "Finschafen Urban LLG",
         "District": "Finschafen District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.8413475,
+        "y": -6.613095386
     },
     {
         "Shape_Area": 936343959.8,
@@ -976,8 +1183,11 @@
         "Totpop2021_count": 123,
         "Totpop2021_sum": 31888.95119,
         "LLG": "Gadsup/Tairora Rural",
+        "ADM3_EN_2": "Gadsup/Tairora Rural LLG",
         "District": "Kainanatu District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.967216,
+        "y": -6.381634599
     },
     {
         "Shape_Area": 175199004.3,
@@ -990,8 +1200,11 @@
         "Totpop2021_count": 286,
         "Totpop2021_sum": 109275.2666,
         "LLG": "Gahuku Rural",
+        "ADM3_EN_2": "Gahuku Rural LLG",
         "District": "Goroka District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.4114402,
+        "y": -6.052433974
     },
     {
         "Shape_Area": 1934769270,
@@ -1004,8 +1217,11 @@
         "Totpop2021_count": 23,
         "Totpop2021_sum": 15101.24836,
         "LLG": "Gama  Rural",
+        "ADM3_EN_2": "Gama Rural LLG",
         "District": "Usino Bundi District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 144.9254036,
+        "y": -5.218791942
     },
     {
         "Shape_Area": 3414276880,
@@ -1018,8 +1234,11 @@
         "Totpop2021_count": 42,
         "Totpop2021_sum": 12767,
         "LLG": "Gasmata Rural",
+        "ADM3_EN_2": "Gasmata Rural LLG",
         "District": "Kandrian/Gloucester District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 150.2641043,
+        "y": -6.071402331
     },
     {
         "Shape_Area": 477345611,
@@ -1032,8 +1251,11 @@
         "Totpop2021_count": 30,
         "Totpop2021_sum": 28569,
         "LLG": "Gawanga Rural",
+        "ADM3_EN_2": "Gawanga Rural LLG",
         "District": "Ambunti/Drekikier District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 142.7350265,
+        "y": -3.731077292
     },
     {
         "Shape_Area": 1384884782,
@@ -1046,8 +1268,11 @@
         "Totpop2021_count": 41,
         "Totpop2021_sum": 15790,
         "LLG": "Gawi Rural",
+        "ADM3_EN_2": "Gawi Rural LLG",
         "District": "Wosera Gawi District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.1213347,
+        "y": -4.23744181
     },
     {
         "Shape_Area": 183272215.1,
@@ -1060,8 +1285,11 @@
         "Totpop2021_count": 81,
         "Totpop2021_sum": 38515,
         "LLG": "Gena/Waugla Rural",
+        "ADM3_EN_2": "Gena/Waugla Rural LLG",
         "District": "Kerowagi District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.9226407,
+        "y": -5.915862973
     },
     {
         "Shape_Area": 1411109845,
@@ -1074,8 +1302,11 @@
         "Totpop2021_count": 61,
         "Totpop2021_sum": 16184,
         "LLG": "Gloucester Rural",
+        "ADM3_EN_2": "Gloucester Rural LLG",
         "District": "Kandrian/Gloucester District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 148.5383319,
+        "y": -5.61382562
     },
     {
         "Shape_Area": 7634217255,
@@ -1088,8 +1319,11 @@
         "Totpop2021_count": 70,
         "Totpop2021_sum": 49798,
         "LLG": "Gogodala Rural LLG",
+        "ADM3_EN_2": "Gogodala Rural LLG",
         "District": "Delta Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 142.7005769,
+        "y": -8.056024766
     },
     {
         "Shape_Area": 705194032.9,
@@ -1102,8 +1336,11 @@
         "Totpop2021_count": 39,
         "Totpop2021_sum": 46833.30337,
         "LLG": "Goodenough Isla",
+        "ADM3_EN_2": "Goodenough Island LLG",
         "District": "Kiriwina-Goodenough District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 150.2417864,
+        "y": -9.348989376
     },
     {
         "Shape_Area": 6843310.792,
@@ -1116,8 +1353,11 @@
         "Totpop2021_count": 61,
         "Totpop2021_sum": 31866,
         "LLG": "Goroka Urban",
+        "ADM3_EN_2": "Goroka Urban LLG",
         "District": "Goroka District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.390764,
+        "y": -6.077095995
     },
     {
         "Shape_Area": 4339746907,
@@ -1130,8 +1370,11 @@
         "Totpop2021_count": 70,
         "Totpop2021_sum": 23757,
         "LLG": "Green River Rural",
+        "ADM3_EN_2": "Green River Rural LLG",
         "District": "Vanimo/Green River District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.3601694,
+        "y": -3.910858843
     },
     {
         "Shape_Area": 2908993475,
@@ -1144,8 +1387,11 @@
         "Totpop2021_count": 59,
         "Totpop2021_sum": 5674,
         "LLG": "Guari Rural",
+        "ADM3_EN_2": "Guari Rural LLG",
         "District": "Goilala District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 146.685392,
+        "y": -8.099325408
     },
     {
         "Shape_Area": 335275192.3,
@@ -1158,8 +1404,11 @@
         "Totpop2021_count": 51,
         "Totpop2021_sum": 26295,
         "LLG": "Gumine Rural",
+        "ADM3_EN_2": "Gumine Rural LLG",
         "District": "Gumine District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.8366418,
+        "y": -6.262847002
     },
     {
         "Shape_Area": 235222540.3,
@@ -1172,8 +1421,11 @@
         "Totpop2021_count": 21,
         "Totpop2021_sum": 75062,
         "LLG": "Hayapuga Rural",
+        "ADM3_EN_2": "Hayapuga Rural LLG",
         "District": "Tari/Pori District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 142.8744126,
+        "y": -5.912410494
     },
     {
         "Shape_Area": 919644032.2,
@@ -1186,8 +1438,11 @@
         "Totpop2021_count": 190,
         "Totpop2021_sum": 72266,
         "LLG": "Higaturu Rural",
+        "ADM3_EN_2": "Higaturu Rural LLG",
         "District": "Sohe District",
-        "Province": "Northern (Oro)"
+        "Province": "Northern (Oro)",
+        "x": 148.0958211,
+        "y": -8.739293921
     },
     {
         "Shape_Area": 1637310847,
@@ -1200,8 +1455,11 @@
         "Totpop2021_count": 77,
         "Totpop2021_sum": 73266,
         "LLG": "Hiri Rural",
+        "ADM3_EN_2": "Hiri Rural LLG",
         "District": "Hiri-Koiari District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 147.1471605,
+        "y": -9.260234045
     },
     {
         "Shape_Area": 581232959.9,
@@ -1214,8 +1472,11 @@
         "Totpop2021_count": 45,
         "Totpop2021_sum": 42579,
         "LLG": "Hoskins Rural",
+        "ADM3_EN_2": "Hoskins Rural LLG",
         "District": "Nakanai District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 150.4747722,
+        "y": -5.540365423
     },
     {
         "Shape_Area": 281955182.8,
@@ -1228,8 +1489,11 @@
         "Totpop2021_count": 51,
         "Totpop2021_sum": 20319.72781,
         "LLG": "Burum Kwat",
+        "ADM3_EN_2": "Hube Rural LLG",
         "District": "Finschafen District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.5216204,
+        "y": -6.41692402
     },
     {
         "Shape_Area": 1476090491,
@@ -1242,8 +1506,11 @@
         "Totpop2021_count": 80,
         "Totpop2021_sum": 67853,
         "LLG": "Huhu Rural",
+        "ADM3_EN_2": "Huhu Rural LLG",
         "District": "Alotau District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 150.3220032,
+        "y": -10.38759018
     },
     {
         "Shape_Area": 1115702548,
@@ -1256,8 +1523,11 @@
         "Totpop2021_count": 72,
         "Totpop2021_sum": 121414,
         "LLG": "Hulia Rural",
+        "ADM3_EN_2": "Hulia Rural LLG",
         "District": "Hulia District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 143.040278,
+        "y": -6.088777509
     },
     {
         "Shape_Area": 84039912.41,
@@ -1270,8 +1540,11 @@
         "Totpop2021_count": 19,
         "Totpop2021_sum": 6280,
         "LLG": "Iabu Rural",
+        "ADM3_EN_2": "Iabu Rural LLG",
         "District": "Bogia District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.0334965,
+        "y": -4.076312489
     },
     {
         "Shape_Area": 330444988.8,
@@ -1284,8 +1557,11 @@
         "Totpop2021_count": 91,
         "Totpop2021_sum": 35564,
         "LLG": "Ialibu Basin Rural",
+        "ADM3_EN_2": "Ialibu Basin Rural LLG",
         "District": "Imbonggu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.9659624,
+        "y": -6.169613446
     },
     {
         "Shape_Area": 32269786.63,
@@ -1298,8 +1574,11 @@
         "Totpop2021_count": 33,
         "Totpop2021_sum": 18320,
         "LLG": "Ialibu Urban",
+        "ADM3_EN_2": "Ialibu Urban LLG",
         "District": "Ialibu/Pangia District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.9630516,
+        "y": -6.266120572
     },
     {
         "Shape_Area": 3352027534,
@@ -1312,8 +1591,11 @@
         "Totpop2021_count": 70,
         "Totpop2021_sum": 23883,
         "LLG": "Ihu Rural",
+        "ADM3_EN_2": "Ihu Rural LLG",
         "District": "Kikori District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 145.4996214,
+        "y": -7.585597956
     },
     {
         "Shape_Area": 461316085.3,
@@ -1326,8 +1608,11 @@
         "Totpop2021_count": 41,
         "Totpop2021_sum": 49374,
         "LLG": "Imbongu Rural",
+        "ADM3_EN_2": "Imbongu Rural LLG",
         "District": "Imbonggu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 144.0878306,
+        "y": -6.127490768
     },
     {
         "Shape_Area": 942446790.3,
@@ -1340,8 +1625,11 @@
         "Totpop2021_count": 55,
         "Totpop2021_sum": 38983,
         "LLG": "Inland Baining Rural",
+        "ADM3_EN_2": "Inland Baining Rural LLG",
         "District": "Gazelle District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 151.9360878,
+        "y": -4.44648432
     },
     {
         "Shape_Area": 1585948849,
@@ -1354,8 +1642,11 @@
         "Totpop2021_count": 69,
         "Totpop2021_sum": 46550,
         "LLG": "Jimi Rural",
+        "ADM3_EN_2": "Jimi Rural LLG",
         "District": "Jimi District",
-        "Province": "Jiwaka"
+        "Province": "Jiwaka",
+        "x": 144.5409917,
+        "y": -5.493585315
     },
     {
         "Shape_Area": 2641987263,
@@ -1368,8 +1659,11 @@
         "Totpop2021_count": 94,
         "Totpop2021_sum": 30538,
         "LLG": "Josephstaal Rural",
+        "ADM3_EN_2": "Josephstaal Rural LLG",
         "District": "Middle Ramu District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.0867211,
+        "y": -4.825820816
     },
     {
         "Shape_Area": 279944725,
@@ -1382,8 +1676,11 @@
         "Totpop2021_count": 143,
         "Totpop2021_sum": 36443.30525,
         "LLG": "Kafentina Rural",
+        "ADM3_EN_2": "Kafentina Rural LLG",
         "District": "Henganofi District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.686215,
+        "y": -6.2545775
     },
     {
         "Shape_Area": 456983824.2,
@@ -1396,8 +1693,11 @@
         "Totpop2021_count": 86,
         "Totpop2021_sum": 40856.20183,
         "LLG": "Kagua Rural",
+        "ADM3_EN_2": "Kagua Rural LLG",
         "District": "Kagua/Erave District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.846196,
+        "y": -6.445523599
     },
     {
         "Shape_Area": 2964999.333,
@@ -1410,8 +1710,11 @@
         "Totpop2021_count": 31,
         "Totpop2021_sum": 15138,
         "LLG": "Kainantu Urban",
+        "ADM3_EN_2": "Kainantu Urban LLG",
         "District": "Kainanatu District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.864613,
+        "y": -6.290371708
     },
     {
         "Shape_Area": 598563959.3,
@@ -1424,8 +1727,11 @@
         "Totpop2021_count": 49,
         "Totpop2021_sum": 16205,
         "LLG": "Kaintiba Rural",
+        "ADM3_EN_2": "Kaintiba Rural LLG",
         "District": "Kerema District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 146.0306743,
+        "y": -7.524870602
     },
     {
         "Shape_Area": 1730343500,
@@ -1438,8 +1744,11 @@
         "Totpop2021_count": 105,
         "Totpop2021_sum": 33439,
         "LLG": "Kairuku Rural",
+        "ADM3_EN_2": "Kairuku Rural LLG",
         "District": "Kairuku - Hiri District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 146.7984031,
+        "y": -8.903609191
     },
     {
         "Shape_Area": 138000861.9,
@@ -1452,8 +1761,11 @@
         "Totpop2021_count": 43,
         "Totpop2021_sum": 17676.66798,
         "LLG": "Kamano No. 1 Rural",
+        "ADM3_EN_2": "Kamano No. 1 Rural LLG",
         "District": "Kainanatu District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.8027535,
+        "y": -6.275703941
     },
     {
         "Shape_Area": 236116144.6,
@@ -1466,8 +1778,11 @@
         "Totpop2021_count": 51,
         "Totpop2021_sum": 13302.71482,
         "LLG": "Kamano No. 2 Rural",
+        "ADM3_EN_2": "Kamano No. 2 Rural LLG",
         "District": "Kainanatu District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.7080943,
+        "y": -6.386669951
     },
     {
         "Shape_Area": 858714115.2,
@@ -1480,8 +1795,11 @@
         "Totpop2021_count": 68,
         "Totpop2021_sum": 44215,
         "LLG": "Kandep Rural",
+        "ADM3_EN_2": "Kandep Rural LLG",
         "District": "Kandep District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.5824223,
+        "y": -5.805398572
     },
     {
         "Shape_Area": 2264485704,
@@ -1494,8 +1812,11 @@
         "Totpop2021_count": 57,
         "Totpop2021_sum": 18582,
         "LLG": "Kandrian Coastal Rural",
+        "ADM3_EN_2": "Kandrian Coastal Rural LLG",
         "District": "Kandrian/Gloucester District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 149.018258,
+        "y": -5.911847484
     },
     {
         "Shape_Area": 2523429276,
@@ -1508,8 +1829,11 @@
         "Totpop2021_count": 80,
         "Totpop2021_sum": 21250,
         "LLG": "Kandrian Inland Rural",
+        "ADM3_EN_2": "Kandrian Inland Rural LLG",
         "District": "Kandrian/Gloucester District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 149.5803382,
+        "y": -5.999101419
     },
     {
         "Shape_Area": 1472050504,
@@ -1522,8 +1846,11 @@
         "Totpop2021_count": 66,
         "Totpop2021_sum": 44199.8646,
         "LLG": "Kapao Rural",
+        "ADM3_EN_2": "Kapao Rural LLG",
         "District": "Menyamya District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.3480746,
+        "y": -7.386129615
     },
     {
         "Shape_Area": 7649558375,
@@ -1536,8 +1863,11 @@
         "Totpop2021_count": 59,
         "Totpop2021_sum": 27051,
         "LLG": "Karawari Rural",
+        "ADM3_EN_2": "Karawari Rural LLG",
         "District": "Angoram District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.3139888,
+        "y": -4.757844177
     },
     {
         "Shape_Area": 3012782257,
@@ -1550,8 +1880,11 @@
         "Totpop2021_count": 86,
         "Totpop2021_sum": 38586,
         "LLG": "Karimui Rural",
+        "ADM3_EN_2": "Karimui Rural LLG",
         "District": "Karimui/Nomane District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.8650285,
+        "y": -6.582146335
     },
     {
         "Shape_Area": 191417754,
@@ -1564,8 +1897,11 @@
         "Totpop2021_count": 72,
         "Totpop2021_sum": 40740,
         "LLG": "Karints Rural",
+        "ADM3_EN_2": "Karints Rural LLG",
         "District": "Mendi/Munihu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.6057793,
+        "y": -6.025091086
     },
     {
         "Shape_Area": 434921163.2,
@@ -1578,8 +1914,11 @@
         "Totpop2021_count": 107,
         "Totpop2021_sum": 67991,
         "LLG": "Karkar Rural",
+        "ADM3_EN_2": "Karkar Rural LLG",
         "District": "Sumkar District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.9946165,
+        "y": -4.656838467
     },
     {
         "Shape_Area": 22642019.32,
@@ -1592,8 +1931,11 @@
         "Totpop2021_count": 53,
         "Totpop2021_sum": 22725,
         "LLG": "Kavieng Urban",
+        "ADM3_EN_2": "Kavieng Urban LLG",
         "District": "Kavieng District",
-        "Province": "New Ireland"
+        "Province": "New Ireland",
+        "x": 150.8095709,
+        "y": -2.583405691
     },
     {
         "Shape_Area": 3430722754,
@@ -1606,8 +1948,11 @@
         "Totpop2021_count": 71,
         "Totpop2021_sum": 35462,
         "LLG": "Keram Rural",
+        "ADM3_EN_2": "Keram Rural LLG",
         "District": "Angoram District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 144.1393811,
+        "y": -4.517732234
     },
     {
         "Shape_Area": 1764278.55,
@@ -1620,8 +1965,11 @@
         "Totpop2021_count": 12,
         "Totpop2021_sum": 8527,
         "LLG": "Kerema Urban",
+        "ADM3_EN_2": "Kerema Urban LLG",
         "District": "Kerema District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 145.7718297,
+        "y": -7.963620739
     },
     {
         "Shape_Area": 2099138.456,
@@ -1634,8 +1982,11 @@
         "Totpop2021_count": 7,
         "Totpop2021_sum": 7911.204641,
         "LLG": "Kerowagi Urban",
+        "ADM3_EN_2": "Kerowagi Urban LLG",
         "District": "Kerowagi District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.8571204,
+        "y": -5.897242489
     },
     {
         "Shape_Area": 256142695.5,
@@ -1648,8 +1999,11 @@
         "Totpop2021_count": 124,
         "Totpop2021_sum": 38309,
         "LLG": "Kewabi Rural",
+        "ADM3_EN_2": "Kewabi Rural LLG",
         "District": "Ialibu/Pangia District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.9066664,
+        "y": -6.298955142
     },
     {
         "Shape_Area": 5087175.188,
@@ -1662,8 +2016,11 @@
         "Totpop2021_count": 32,
         "Totpop2021_sum": 23932,
         "LLG": "Kimbe Urban",
+        "ADM3_EN_2": "Kimbe Urban LLG",
         "District": "Talasea District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 150.1469791,
+        "y": -5.554888092
     },
     {
         "Shape_Area": 1330408946,
@@ -1676,8 +2033,11 @@
         "Totpop2021_count": 30,
         "Totpop2021_sum": 3583,
         "LLG": "Kira Rural",
+        "ADM3_EN_2": "Kira Rural LLG",
         "District": "Sohe District",
-        "Province": "Northern (Oro)"
+        "Province": "Northern (Oro)",
+        "x": 147.3389612,
+        "y": -8.112741654
     },
     {
         "Shape_Area": 382739490.7,
@@ -1690,8 +2050,11 @@
         "Totpop2021_count": 99,
         "Totpop2021_sum": 51880,
         "LLG": "Kiriwina Rural",
+        "ADM3_EN_2": "Kiriwina Rural LLG",
         "District": "Kiriwina-Goodenough District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 151.0722126,
+        "y": -8.565362109
     },
     {
         "Shape_Area": 7429425753,
@@ -1704,8 +2067,11 @@
         "Totpop2021_count": 75,
         "Totpop2021_sum": 23549,
         "LLG": "Kiunga Rural LLG",
+        "ADM3_EN_2": "Kiunga Rural LLG",
         "District": "North Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 141.4100542,
+        "y": -6.094076241
     },
     {
         "Shape_Area": 17051797.17,
@@ -1718,8 +2084,11 @@
         "Totpop2021_count": 15,
         "Totpop2021_sum": 26778,
         "LLG": "Kiunga Urban LLG",
+        "ADM3_EN_2": "Kiunga Urban LLG",
         "District": "North Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 141.2910105,
+        "y": -6.120766003
     },
     {
         "Shape_Area": 2096379295,
@@ -1732,8 +2101,11 @@
         "Totpop2021_count": 51,
         "Totpop2021_sum": 27533,
         "LLG": "Kiwai Rural LLG",
+        "ADM3_EN_2": "Kiwai Rural LLG",
         "District": "South Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 143.3021708,
+        "y": -8.623570041
     },
     {
         "Shape_Area": 3457503969,
@@ -1746,8 +2118,11 @@
         "Totpop2021_count": 117,
         "Totpop2021_sum": 32043,
         "LLG": "Koiari Rural",
+        "ADM3_EN_2": "Koiari Rural LLG",
         "District": "Hiri-Koiari District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 147.4902526,
+        "y": -9.196495368
     },
     {
         "Shape_Area": 3218363240,
@@ -1760,8 +2135,11 @@
         "Totpop2021_count": 118,
         "Totpop2021_sum": 29702,
         "LLG": "Kokoda Rural",
+        "ADM3_EN_2": "Kokoda Rural LLG",
         "District": "Sohe District",
-        "Province": "Northern (Oro)"
+        "Province": "Northern (Oro)",
+        "x": 147.8164454,
+        "y": -8.927929393
     },
     {
         "Shape_Area": 134898791.8,
@@ -1774,8 +2152,11 @@
         "Totpop2021_count": 46,
         "Totpop2021_sum": 40231,
         "LLG": "Kokopo/Vunamami Urban",
+        "ADM3_EN_2": "Kokopo/Vunamami Urban LLG",
         "District": "Kokopo District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.2500813,
+        "y": -4.383559009
     },
     {
         "Shape_Area": 586692500.4,
@@ -1788,8 +2169,11 @@
         "Totpop2021_count": 58,
         "Totpop2021_sum": 19964,
         "LLG": "Kol Rural",
+        "ADM3_EN_2": "Kol Rural LLG",
         "District": "Jimi District",
-        "Province": "Jiwaka"
+        "Province": "Jiwaka",
+        "x": 144.8581004,
+        "y": -5.697966284
     },
     {
         "Shape_Area": 1090031321,
@@ -1802,8 +2186,11 @@
         "Totpop2021_count": 35,
         "Totpop2021_sum": 12971,
         "LLG": "Komba Rural",
+        "ADM3_EN_2": "Komba Rural LLG",
         "District": "Kabwum District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.3503515,
+        "y": -6.247984827
     },
     {
         "Shape_Area": 26322087.79,
@@ -1816,8 +2203,11 @@
         "Totpop2021_count": 21,
         "Totpop2021_sum": 18356,
         "LLG": "Kombiu Rural",
+        "ADM3_EN_2": "Kombiu Rural LLG",
         "District": "Rabaul District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.2036179,
+        "y": -4.208309119
     },
     {
         "Shape_Area": 1071998669,
@@ -1830,8 +2220,11 @@
         "Totpop2021_count": 94,
         "Totpop2021_sum": 38551,
         "LLG": "Kome Rural",
+        "ADM3_EN_2": "Kome Rural LLG",
         "District": "Menyamya District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 145.9877854,
+        "y": -7.071322154
     },
     {
         "Shape_Area": 1041310518,
@@ -1844,8 +2237,11 @@
         "Totpop2021_count": 51,
         "Totpop2021_sum": 86356,
         "LLG": "Komo Rural",
+        "ADM3_EN_2": "Komo Rural LLG",
         "District": "Hulia District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 142.7920653,
+        "y": -6.096204183
     },
     {
         "Shape_Area": 1914266366,
@@ -1858,8 +2254,11 @@
         "Totpop2021_count": 81,
         "Totpop2021_sum": 35641.06598,
         "LLG": "Kompiam Rural",
+        "ADM3_EN_2": "Kompiam Rural LLG",
         "District": "Kompiam District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.8481298,
+        "y": -5.27810608
     },
     {
         "Shape_Area": 3127196320,
@@ -1872,8 +2271,11 @@
         "Totpop2021_count": 52,
         "Totpop2021_sum": 16734.29744,
         "LLG": "Konoagil Rural",
+        "ADM3_EN_2": "Konoagil Rural LLG",
         "District": "Namatanai District",
-        "Province": "New Ireland"
+        "Province": "New Ireland",
+        "x": 152.8598698,
+        "y": -4.383366903
     },
     {
         "Shape_Area": 2237618499,
@@ -1886,8 +2288,11 @@
         "Totpop2021_count": 54,
         "Totpop2021_sum": 29198,
         "LLG": "Kotidanga Rural",
+        "ADM3_EN_2": "Kotidanga Rural LLG",
         "District": "Kerema District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 145.8213516,
+        "y": -7.524016212
     },
     {
         "Shape_Area": 484899147.3,
@@ -1900,8 +2305,11 @@
         "Totpop2021_count": 175,
         "Totpop2021_sum": 53749.48605,
         "LLG": "Kotna Rural",
+        "ADM3_EN_2": "Kotna Rural LLG",
         "District": "Dei District",
-        "Province": "Western Highlands"
+        "Province": "Western Highlands",
+        "x": 144.3887333,
+        "y": -5.623935883
     },
     {
         "Shape_Area": 390098524.4,
@@ -1914,8 +2322,11 @@
         "Totpop2021_count": 48,
         "Totpop2021_sum": 16906,
         "LLG": "Kotte Rural",
+        "ADM3_EN_2": "Kotte Rural LLG",
         "District": "Finschafen District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.7391788,
+        "y": -6.433918254
     },
     {
         "Shape_Area": 3583690596,
@@ -1928,8 +2339,11 @@
         "Totpop2021_count": 76,
         "Totpop2021_sum": 27080,
         "LLG": "Kove/Kaliai Rural",
+        "ADM3_EN_2": "Kove/Kaliai Rural LLG",
         "District": "Kandrian/Gloucester District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 149.3532701,
+        "y": -5.684734732
     },
     {
         "Shape_Area": 1686134262,
@@ -1942,8 +2356,11 @@
         "Totpop2021_count": 17,
         "Totpop2021_sum": 21943,
         "LLG": "Kovon",
+        "ADM3_EN_2": "Kovon LLG",
         "District": "Middle Ramu District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 144.2919299,
+        "y": -5.053702207
     },
     {
         "Shape_Area": 363957650.7,
@@ -1956,8 +2373,11 @@
         "Totpop2021_count": 92,
         "Totpop2021_sum": 28146,
         "LLG": "Kuare Rural",
+        "ADM3_EN_2": "Kuare Rural LLG",
         "District": "Kagua/Erave District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 144.0258524,
+        "y": -6.52621938
     },
     {
         "Shape_Area": 3509371.477,
@@ -1970,8 +2390,11 @@
         "Totpop2021_count": 29,
         "Totpop2021_sum": 24414,
         "LLG": "Kundiawa Urban",
+        "ADM3_EN_2": "Kundiawa Urban LLG",
         "District": "Kundiawa/Gembogl District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.9689139,
+        "y": -6.020377112
     },
     {
         "Shape_Area": 1052181108,
@@ -1984,8 +2407,11 @@
         "Totpop2021_count": 53,
         "Totpop2021_sum": 32017,
         "LLG": "Kunua",
+        "ADM3_EN_2": "Kunua LLG",
         "District": "North Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 154.8506979,
+        "y": -5.87351445
     },
     {
         "Shape_Area": 196194442.9,
@@ -1998,8 +2424,11 @@
         "Totpop2021_count": 36,
         "Totpop2021_sum": 21917,
         "LLG": "Kup Rural",
+        "ADM3_EN_2": "Kup Rural LLG",
         "District": "Kerowagi District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.7969878,
+        "y": -6.026588304
     },
     {
         "Shape_Area": 838209182.5,
@@ -2012,8 +2441,11 @@
         "Totpop2021_count": 33,
         "Totpop2021_sum": 24545,
         "LLG": "Labuta Rural",
+        "ADM3_EN_2": "Labuta Rural LLG",
         "District": "Nawae District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.2634703,
+        "y": -6.640300296
     },
     {
         "Shape_Area": 43424304.71,
@@ -2026,8 +2458,11 @@
         "Totpop2021_count": 185,
         "Totpop2021_sum": 110911,
         "LLG": "Lae Urban",
+        "ADM3_EN_2": "Lae Urban LLG",
         "District": "Lae District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.9843509,
+        "y": -6.700135949
     },
     {
         "Shape_Area": 681284736.6,
@@ -2040,8 +2475,11 @@
         "Totpop2021_count": 41,
         "Totpop2021_sum": 38353.33162,
         "LLG": "Lagaip Rural",
+        "ADM3_EN_2": "Lagaip Rural LLG",
         "District": "Laigap District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.3846247,
+        "y": -5.479918303
     },
     {
         "Shape_Area": 375518458.5,
@@ -2054,8 +2492,11 @@
         "Totpop2021_count": 97,
         "Totpop2021_sum": 50273,
         "LLG": "Lai Valley Rural",
+        "ADM3_EN_2": "Lai Valley Rural LLG",
         "District": "Mendi/Munihu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.483516,
+        "y": -6.041716769
     },
     {
         "Shape_Area": 2745662564,
@@ -2068,8 +2509,11 @@
         "Totpop2021_count": 204,
         "Totpop2021_sum": 40932,
         "LLG": "Lake Kopiago Rural",
+        "ADM3_EN_2": "Lake Kopiago Rural LLG",
         "District": "Koroba/Kopiago District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 142.4818156,
+        "y": -5.240291891
     },
     {
         "Shape_Area": 2789911318,
@@ -2082,8 +2526,11 @@
         "Totpop2021_count": 61,
         "Totpop2021_sum": 29571,
         "LLG": "Lake Kutubu Rural",
+        "ADM3_EN_2": "Lake Kutubu Rural LLG",
         "District": "Nipa/Kutubu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.3809845,
+        "y": -6.509603732
     },
     {
         "Shape_Area": 12634994337,
@@ -2096,8 +2543,11 @@
         "Totpop2021_count": 43,
         "Totpop2021_sum": 18510,
         "LLG": "Lake Murray Rural LLG",
+        "ADM3_EN_2": "Lake Murray Rural LLG",
         "District": "Middle Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 141.4674761,
+        "y": -6.924901006
     },
     {
         "Shape_Area": 2678422576,
@@ -2110,8 +2560,11 @@
         "Totpop2021_count": 46,
         "Totpop2021_sum": 26681,
         "LLG": "Lakekamu-Tauri Rural",
+        "ADM3_EN_2": "Lakekamu-Tauri Rural LLG",
         "District": "Kerema District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 146.292292,
+        "y": -7.86186744
     },
     {
         "Shape_Area": 699467330.4,
@@ -2124,8 +2577,11 @@
         "Totpop2021_count": 117,
         "Totpop2021_sum": 14073,
         "LLG": "Lamari Rural",
+        "ADM3_EN_2": "Lamari Rural LLG",
         "District": "Obura/Wonenara District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.8959487,
+        "y": -6.63341606
     },
     {
         "Shape_Area": 2010185329,
@@ -2138,8 +2594,11 @@
         "Totpop2021_count": 48,
         "Totpop2021_sum": 19391,
         "LLG": "Lassul Baining Rural",
+        "ADM3_EN_2": "Lassul Baining Rural LLG",
         "District": "Gazelle District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 151.7154141,
+        "y": -4.522115597
     },
     {
         "Shape_Area": 225947249.5,
@@ -2152,8 +2611,11 @@
         "Totpop2021_count": 29,
         "Totpop2021_sum": 9900,
         "LLG": "Lelemadih/Bupichupeu",
+        "ADM3_EN_2": "Lelemadih/Bupichupeu LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 147.198963,
+        "y": -2.045639027
     },
     {
         "Shape_Area": 115642710.8,
@@ -2166,8 +2628,11 @@
         "Totpop2021_count": 36,
         "Totpop2021_sum": 38625,
         "LLG": "Livuan/Reimber Rural",
+        "ADM3_EN_2": "Livuan/Reimber Rural LLG",
         "District": "Gazelle District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.0617111,
+        "y": -4.232324213
     },
     {
         "Shape_Area": 8150685.665,
@@ -2180,8 +2645,11 @@
         "Totpop2021_count": 21,
         "Totpop2021_sum": 11853,
         "LLG": "Lorengau Urban",
+        "ADM3_EN_2": "Lorengau Urban LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 147.2792459,
+        "y": -2.03578894
     },
     {
         "Shape_Area": 51275437.93,
@@ -2194,8 +2662,11 @@
         "Totpop2021_count": 15,
         "Totpop2021_sum": 5348,
         "LLG": "Los Negros",
+        "ADM3_EN_2": "Los Negros LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 147.3897536,
+        "y": -2.044922783
     },
     {
         "Shape_Area": 304326193.9,
@@ -2208,8 +2679,11 @@
         "Totpop2021_count": 103,
         "Totpop2021_sum": 150675,
         "LLG": "Louisiade Rural",
+        "ADM3_EN_2": "Louisiade Rural LLG",
         "District": "Samarai-Murua District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 152.655354,
+        "y": -10.72923165
     },
     {
         "Shape_Area": 1263017407,
@@ -2222,8 +2696,11 @@
         "Totpop2021_count": 85,
         "Totpop2021_sum": 31882,
         "LLG": "Lovongai Rural",
+        "ADM3_EN_2": "Lovongai Rural LLG",
         "District": "Kavieng District",
-        "Province": "New Ireland"
+        "Province": "New Ireland",
+        "x": 150.2380355,
+        "y": -2.529820193
     },
     {
         "Shape_Area": 181001893.3,
@@ -2236,8 +2713,11 @@
         "Totpop2021_count": 146,
         "Totpop2021_sum": 60426.21552,
         "LLG": "Lower Asaro Rural",
+        "ADM3_EN_2": "Lower Asaro Rural LLG",
         "District": "Daulo District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.2675664,
+        "y": -5.997166164
     },
     {
         "Shape_Area": 232755393.9,
@@ -2250,8 +2730,11 @@
         "Totpop2021_count": 138,
         "Totpop2021_sum": 61446.95851,
         "LLG": "Lower Benna",
+        "ADM3_EN_2": "Lower Benna LLG",
         "District": "Unggai/Benna District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.4755343,
+        "y": -6.157879311
     },
     {
         "Shape_Area": 483968036,
@@ -2264,8 +2747,11 @@
         "Totpop2021_count": 138,
         "Totpop2021_sum": 45347,
         "LLG": "Lower Mendi Rural",
+        "ADM3_EN_2": "Lower Mendi Rural LLG",
         "District": "Imbonggu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.720639,
+        "y": -6.18631226
     },
     {
         "Shape_Area": 408073726.8,
@@ -2278,8 +2764,11 @@
         "Totpop2021_count": 76,
         "Totpop2021_sum": 42180.65043,
         "LLG": "Lower Wage",
+        "ADM3_EN_2": "Lower Wage LLG",
         "District": "Komo/Magarima District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 143.286799,
+        "y": -6.083290927
     },
     {
         "Shape_Area": 166144053.8,
@@ -2292,8 +2781,11 @@
         "Totpop2021_count": 52,
         "Totpop2021_sum": 12738,
         "LLG": "Lumusa Rural",
+        "ADM3_EN_2": "Lumusa Rural LLG",
         "District": "Mul/Baiyer District",
-        "Province": "Western Highlands"
+        "Province": "Western Highlands",
+        "x": 144.0394363,
+        "y": -5.559701426
     },
     {
         "Shape_Area": 17846079.8,
@@ -2306,8 +2798,11 @@
         "Totpop2021_count": 85,
         "Totpop2021_sum": 53618,
         "LLG": "Madang Urban",
+        "ADM3_EN_2": "Madang Urban LLG",
         "District": "Madang District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.7852444,
+        "y": -5.222615351
     },
     {
         "Shape_Area": 1149759581,
@@ -2320,8 +2815,11 @@
         "Totpop2021_count": 22,
         "Totpop2021_sum": 18654,
         "LLG": "Maimai Wanwan",
+        "ADM3_EN_2": "Maimai Wanwan LLG",
         "District": "Nuku District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 142.3784645,
+        "y": -3.896008728
     },
     {
         "Shape_Area": 1074028785,
@@ -2334,8 +2832,11 @@
         "Totpop2021_count": 34,
         "Totpop2021_sum": 26450,
         "LLG": "Maip Muritaka Rural",
+        "ADM3_EN_2": "Maip Muritaka Rural LLG",
         "District": "Pogera-Paiela District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.2468562,
+        "y": -5.263155247
     },
     {
         "Shape_Area": 1947415150,
@@ -2348,8 +2849,11 @@
         "Totpop2021_count": 37,
         "Totpop2021_sum": 20131,
         "LLG": "Makamaka Rural",
+        "ADM3_EN_2": "Makamaka Rural LLG",
         "District": "Alotau District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 149.5369398,
+        "y": -9.712030989
     },
     {
         "Shape_Area": 159616206.9,
@@ -2362,8 +2866,11 @@
         "Totpop2021_count": 39,
         "Totpop2021_sum": 34280,
         "LLG": "Maprik/Wora Rural",
+        "ADM3_EN_2": "Maprik/Wora Rural LLG",
         "District": "Maprik District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.0277886,
+        "y": -3.644171022
     },
     {
         "Shape_Area": 419302748.9,
@@ -2376,8 +2883,11 @@
         "Totpop2021_count": 21,
         "Totpop2021_sum": 28199,
         "LLG": "Maramatana Rural",
+        "ADM3_EN_2": "Maramatana Rural LLG",
         "District": "Alotau District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 150.4142621,
+        "y": -10.22245356
     },
     {
         "Shape_Area": 546464759.9,
@@ -2390,8 +2900,11 @@
         "Totpop2021_count": 19,
         "Totpop2021_sum": 7020,
         "LLG": "Maramuni Rural",
+        "ADM3_EN_2": "Maramuni Rural LLG",
         "District": "Wabag District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.489903,
+        "y": -5.200190032
     },
     {
         "Shape_Area": 3778483839,
@@ -2404,8 +2917,11 @@
         "Totpop2021_count": 64,
         "Totpop2021_sum": 37330,
         "LLG": "Marienberg Rural",
+        "ADM3_EN_2": "Marienberg Rural LLG",
         "District": "Angoram District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 144.3541098,
+        "y": -4.132106768
     },
     {
         "Shape_Area": 604593705.5,
@@ -2418,8 +2934,11 @@
         "Totpop2021_count": 39,
         "Totpop2021_sum": 34760,
         "LLG": "Mawase Rural",
+        "ADM3_EN_2": "Mawase Rural LLG",
         "District": "Nuku District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 142.5348673,
+        "y": -3.755212945
     },
     {
         "Shape_Area": 2825212172,
@@ -2432,8 +2951,11 @@
         "Totpop2021_count": 74,
         "Totpop2021_sum": 36958,
         "LLG": "Mekeo Kuni Rural",
+        "ADM3_EN_2": "Mekeo Kuni Rural LLG",
         "District": "Kairuku - Hiri District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 146.6815134,
+        "y": -8.552610634
     },
     {
         "Shape_Area": 1414866072,
@@ -2446,8 +2968,11 @@
         "Totpop2021_count": 52,
         "Totpop2021_sum": 12739,
         "LLG": "Melkoi Rural",
+        "ADM3_EN_2": "Melkoi Rural LLG",
         "District": "Pomio District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 150.830218,
+        "y": -5.890132788
     },
     {
         "Shape_Area": 15155534.58,
@@ -2460,8 +2985,11 @@
         "Totpop2021_count": 39,
         "Totpop2021_sum": 40918,
         "LLG": "Mendi Urban",
+        "ADM3_EN_2": "Mendi Urban LLG",
         "District": "Mendi/Munihu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.6580861,
+        "y": -6.141154115
     },
     {
         "Shape_Area": 156579897.9,
@@ -2474,8 +3002,11 @@
         "Totpop2021_count": 157,
         "Totpop2021_sum": 70832.73343,
         "LLG": "Mimanalo Rural",
+        "ADM3_EN_2": "Mimanalo Rural LLG",
         "District": "Goroka District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.3540277,
+        "y": -6.014424611
     },
     {
         "Shape_Area": 235483566.3,
@@ -2488,8 +3019,11 @@
         "Totpop2021_count": 79,
         "Totpop2021_sum": 23537,
         "LLG": "Mitnande Rural",
+        "ADM3_EN_2": "Mitnande Rural LLG",
         "District": "Kundiawa/Gembogl District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 145.082165,
+        "y": -5.866295645
     },
     {
         "Shape_Area": 23143791057,
@@ -2502,8 +3036,11 @@
         "Totpop2021_count": 72,
         "Totpop2021_sum": 21617,
         "LLG": "Morehead Rural LLG",
+        "ADM3_EN_2": "Morehead Rural LLG",
         "District": "South Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 141.6996663,
+        "y": -8.521814796
     },
     {
         "Shape_Area": 1694671522,
@@ -2516,8 +3053,11 @@
         "Totpop2021_count": 40,
         "Totpop2021_sum": 26858,
         "LLG": "Morobe Rural",
+        "ADM3_EN_2": "Morobe Rural LLG",
         "District": "Huon District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.4551216,
+        "y": -7.738092729
     },
     {
         "Shape_Area": 1740531031,
@@ -2530,8 +3070,11 @@
         "Totpop2021_count": 33,
         "Totpop2021_sum": 58234,
         "LLG": "Mosa Rural",
+        "ADM3_EN_2": "Mosa Rural LLG",
         "District": "Nakanai District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 150.3474474,
+        "y": -5.768098554
     },
     {
         "Shape_Area": 3941742357,
@@ -2544,8 +3087,11 @@
         "Totpop2021_count": 54,
         "Totpop2021_sum": 6162,
         "LLG": "Mt Bosavi Rural",
+        "ADM3_EN_2": "Mt Bosavi Rural LLG",
         "District": "Nipa/Kutubu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 142.9334064,
+        "y": -6.57776236
     },
     {
         "Shape_Area": 68971302.81,
@@ -2558,8 +3104,11 @@
         "Totpop2021_count": 43,
         "Totpop2021_sum": 23117,
         "LLG": "Mt Digine Rural",
+        "ADM3_EN_2": "Mt Digine Rural LLG",
         "District": "Gumine District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.9167205,
+        "y": -6.073724209
     },
     {
         "Shape_Area": 791964169.9,
@@ -2572,8 +3121,11 @@
         "Totpop2021_count": 134,
         "Totpop2021_sum": 53556,
         "LLG": "Mt Giluwe Rural",
+        "ADM3_EN_2": "Mt Giluwe Rural LLG",
         "District": "Tambul/Nebilyer District",
-        "Province": "Western Highlands"
+        "Province": "Western Highlands",
+        "x": 143.9751187,
+        "y": -5.896767214
     },
     {
         "Shape_Area": 301904292.1,
@@ -2586,8 +3138,11 @@
         "Totpop2021_count": 298,
         "Totpop2021_sum": 134202,
         "LLG": "Mt Hagen Rural",
+        "ADM3_EN_2": "Mt Hagen Rural LLG",
         "District": "Mt Hagen District",
-        "Province": "Western Highlands"
+        "Province": "Western Highlands",
+        "x": 144.2384572,
+        "y": -5.838235868
     },
     {
         "Shape_Area": 9723569.055,
@@ -2600,8 +3155,11 @@
         "Totpop2021_count": 70,
         "Totpop2021_sum": 47064,
         "LLG": "Mt Hagen Urban",
+        "ADM3_EN_2": "Mt Hagen Urban LLG",
         "District": "Mt Hagen District",
-        "Province": "Western Highlands"
+        "Province": "Western Highlands",
+        "x": 144.2315718,
+        "y": -5.855051164
     },
     {
         "Shape_Area": 498309086.8,
@@ -2614,8 +3172,11 @@
         "Totpop2021_count": 86,
         "Totpop2021_sum": 21660.22556,
         "LLG": "Mt. Michael Rural",
+        "ADM3_EN_2": "Mt. Michael Rural LLG",
         "District": "Lufa District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.3021455,
+        "y": -6.406512549
     },
     {
         "Shape_Area": 296977495.8,
@@ -2628,8 +3189,11 @@
         "Totpop2021_count": 78,
         "Totpop2021_sum": 54597,
         "LLG": "Mul Rural",
+        "ADM3_EN_2": "Mul Rural LLG",
         "District": "Mul/Baiyer District",
-        "Province": "Western Highlands"
+        "Province": "Western Highlands",
+        "x": 144.1589203,
+        "y": -5.72670675
     },
     {
         "Shape_Area": 1311770997,
@@ -2642,8 +3206,11 @@
         "Totpop2021_count": 54,
         "Totpop2021_sum": 32964,
         "LLG": "Mumeng Rural",
+        "ADM3_EN_2": "Mumeng Rural LLG",
         "District": "Bulolo District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.5554225,
+        "y": -6.934971906
     },
     {
         "Shape_Area": 390330670.3,
@@ -2656,8 +3223,11 @@
         "Totpop2021_count": 37,
         "Totpop2021_sum": 4368,
         "LLG": "Murat Rural",
+        "ADM3_EN_2": "Murat Rural LLG",
         "District": "Kavieng District",
-        "Province": "New Ireland"
+        "Province": "New Ireland",
+        "x": 149.648942,
+        "y": -1.456191847
     },
     {
         "Shape_Area": 939060253.6,
@@ -2670,8 +3240,11 @@
         "Totpop2021_count": 26,
         "Totpop2021_sum": 45879,
         "LLG": "Murua Rural",
+        "ADM3_EN_2": "Murua Rural LLG",
         "District": "Samarai-Murua District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 152.7285526,
+        "y": -9.111847144
     },
     {
         "Shape_Area": 748742176.2,
@@ -2684,8 +3257,11 @@
         "Totpop2021_count": 39,
         "Totpop2021_sum": 21653,
         "LLG": "Nabak Rural",
+        "ADM3_EN_2": "Nabak Rural LLG",
         "District": "Nawae District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.9913862,
+        "y": -6.455336436
     },
     {
         "Shape_Area": 1170238697,
@@ -2698,8 +3274,11 @@
         "Totpop2021_count": 41,
         "Totpop2021_sum": 17082,
         "LLG": "Naho Rawa Rural",
+        "ADM3_EN_2": "Naho Rawa Rural LLG",
         "District": "Rai Coast District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 146.0585397,
+        "y": -5.885367204
     },
     {
         "Shape_Area": 162700527.9,
@@ -2712,8 +3291,11 @@
         "Totpop2021_count": 18,
         "Totpop2021_sum": 6350,
         "LLG": "Nali Sopat/Penabu",
+        "ADM3_EN_2": "Nali Sopat/Penabu LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 147.1823178,
+        "y": -2.138463679
     },
     {
         "Shape_Area": 1252303347,
@@ -2726,8 +3308,11 @@
         "Totpop2021_count": 85,
         "Totpop2021_sum": 34241.70256,
         "LLG": "Namatanai Rural",
+        "ADM3_EN_2": "Namatanai Rural LLG",
         "District": "Namatanai District",
-        "Province": "New Ireland"
+        "Province": "New Ireland",
+        "x": 152.6118506,
+        "y": -3.855522485
     },
     {
         "Shape_Area": 2337484764,
@@ -2740,8 +3325,11 @@
         "Totpop2021_count": 32,
         "Totpop2021_sum": 20330,
         "LLG": "Namea Rural",
+        "ADM3_EN_2": "Namea Rural LLG",
         "District": "Telefomin District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.9866401,
+        "y": -3.882045637
     },
     {
         "Shape_Area": 536070159.4,
@@ -2754,8 +3342,11 @@
         "Totpop2021_count": 45,
         "Totpop2021_sum": 35017.13541,
         "LLG": "Nanima Kariba",
+        "ADM3_EN_2": "Nanima Kariba LLG",
         "District": "Menyamya District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.1621024,
+        "y": -7.408322844
     },
     {
         "Shape_Area": 266472478,
@@ -2768,8 +3359,11 @@
         "Totpop2021_count": 485,
         "Totpop2021_sum": 513918,
         "LLG": "National Capital District",
+        "ADM3_EN_2": "National Capital District",
         "District": "National Capital District",
-        "Province": "National Capital District"
+        "Province": "National Capital District",
+        "x": 147.1990319,
+        "y": -9.43690525
     },
     {
         "Shape_Area": 657534126.9,
@@ -2782,8 +3376,11 @@
         "Totpop2021_count": 29,
         "Totpop2021_sum": 19097.4006,
         "LLG": "Nayudo Rural",
+        "ADM3_EN_2": "Nayudo Rural LLG",
         "District": "Rai Coast District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 146.5174102,
+        "y": -5.887268052
     },
     {
         "Shape_Area": 1000355109,
@@ -2796,8 +3393,11 @@
         "Totpop2021_count": 69,
         "Totpop2021_sum": 51197,
         "LLG": "Nebilyer Rural",
+        "ADM3_EN_2": "Nebilyer Rural LLG",
         "District": "Tambul/Nebilyer District",
-        "Province": "Western Highlands"
+        "Province": "Western Highlands",
+        "x": 144.2897799,
+        "y": -6.063868461
     },
     {
         "Shape_Area": 139742130.8,
@@ -2810,8 +3410,11 @@
         "Totpop2021_count": 21,
         "Totpop2021_sum": 95221,
         "LLG": "Nembi Plateau Rural",
+        "ADM3_EN_2": "Nembi Plateau Rural LLG",
         "District": "Nipa/Kutubu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.4827307,
+        "y": -6.27309634
     },
     {
         "Shape_Area": 94025302.15,
@@ -2824,8 +3427,11 @@
         "Totpop2021_count": 58,
         "Totpop2021_sum": 26319,
         "LLG": "Niglkande Rural",
+        "ADM3_EN_2": "Niglkande Rural LLG",
         "District": "Kundiawa/Gembogl District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 145.0519092,
+        "y": -5.950506985
     },
     {
         "Shape_Area": 32795747.47,
@@ -2838,8 +3444,11 @@
         "Totpop2021_count": 9,
         "Totpop2021_sum": 5379,
         "LLG": "Nigoherm",
+        "ADM3_EN_2": "Nigoherm LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 144.5982809,
+        "y": -1.322202077
     },
     {
         "Shape_Area": 218816132.7,
@@ -2852,8 +3461,11 @@
         "Totpop2021_count": 50,
         "Totpop2021_sum": 30688,
         "LLG": "Nimamar Rural",
+        "ADM3_EN_2": "Nimamar Rural LLG",
         "District": "Namatanai District",
-        "Province": "New Ireland"
+        "Province": "New Ireland",
+        "x": 152.6017248,
+        "y": -3.101656598
     },
     {
         "Shape_Area": 2355322805,
@@ -2866,8 +3478,11 @@
         "Totpop2021_count": 85,
         "Totpop2021_sum": 26058,
         "LLG": "Ningerum Rural LLG",
+        "ADM3_EN_2": "Ningerum Rural LLG",
         "District": "North Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 141.2041308,
+        "y": -5.630600707
     },
     {
         "Shape_Area": 486934072.4,
@@ -2880,8 +3495,11 @@
         "Totpop2021_count": 243,
         "Totpop2021_sum": 117302,
         "LLG": "Nipa Rural",
+        "ADM3_EN_2": "Nipa Rural LLG",
         "District": "Nipa/Kutubu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.3408382,
+        "y": -6.196137756
     },
     {
         "Shape_Area": 37144509.75,
@@ -2894,8 +3512,11 @@
         "Totpop2021_count": 30,
         "Totpop2021_sum": 8426,
         "LLG": "Nissan",
+        "ADM3_EN_2": "Nissan LLG",
         "District": "North Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 154.1956466,
+        "y": -4.489263265
     },
     {
         "Shape_Area": 21352376483,
@@ -2908,8 +3529,11 @@
         "Totpop2021_count": 82,
         "Totpop2021_sum": 23076,
         "LLG": "Nomad Rural LLG",
+        "ADM3_EN_2": "Nomad Rural LLG",
         "District": "Middle Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 142.1834564,
+        "y": -6.888499321
     },
     {
         "Shape_Area": 269850490.1,
@@ -2922,8 +3546,11 @@
         "Totpop2021_count": 46,
         "Totpop2021_sum": 9443,
         "LLG": "Nomane Rural",
+        "ADM3_EN_2": "Nomane Rural LLG",
         "District": "Karimui/Nomane District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 145.0720677,
+        "y": -6.361990068
     },
     {
         "Shape_Area": 153386826.6,
@@ -2936,8 +3563,11 @@
         "Totpop2021_count": 101,
         "Totpop2021_sum": 48865.9407,
         "LLG": "Nondugl Rural",
+        "ADM3_EN_2": "Nondugl Rural LLG",
         "District": "North Waghi District",
-        "Province": "Jiwaka"
+        "Province": "Jiwaka",
+        "x": 144.7656616,
+        "y": -5.849693411
     },
     {
         "Shape_Area": 1850757342,
@@ -2950,8 +3580,11 @@
         "Totpop2021_count": 85,
         "Totpop2021_sum": 40224,
         "LLG": "North Koroba Rural",
+        "ADM3_EN_2": "North Koroba Rural LLG",
         "District": "Koroba/Kopiago District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 142.4686586,
+        "y": -5.652004143
     },
     {
         "Shape_Area": 316938345.9,
@@ -2964,8 +3597,11 @@
         "Totpop2021_count": 171,
         "Totpop2021_sum": 89238.0593,
         "LLG": "North Waghi Rural",
+        "ADM3_EN_2": "North Waghi Rural LLG",
         "District": "North Waghi District",
-        "Province": "Jiwaka"
+        "Province": "Jiwaka",
+        "x": 144.6235743,
+        "y": -5.766776871
     },
     {
         "Shape_Area": 438957161.4,
@@ -2978,8 +3614,11 @@
         "Totpop2021_count": 37,
         "Totpop2021_sum": 27277,
         "LLG": "North Wosera Rural",
+        "ADM3_EN_2": "North Wosera Rural LLG",
         "District": "Wosera Gawi District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 142.8237454,
+        "y": -3.842897892
     },
     {
         "Shape_Area": 254420464.9,
@@ -2992,8 +3631,11 @@
         "Totpop2021_count": 48,
         "Totpop2021_sum": 17112,
         "LLG": "Numbor Rural",
+        "ADM3_EN_2": "Numbor Rural LLG",
         "District": "Yangoru Saussia District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.4683906,
+        "y": -3.679131941
     },
     {
         "Shape_Area": 3496738692,
@@ -3006,8 +3648,11 @@
         "Totpop2021_count": 25,
         "Totpop2021_sum": 31631,
         "LLG": "Oksapmin Rural",
+        "ADM3_EN_2": "Oksapmin Rural LLG",
         "District": "Telefomin District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 142.1197576,
+        "y": -4.996603691
     },
     {
         "Shape_Area": 3639061946,
@@ -3020,8 +3665,11 @@
         "Totpop2021_count": 34,
         "Totpop2021_sum": 6720,
         "LLG": "Olsobip Rural LLG",
+        "ADM3_EN_2": "Olsobip Rural LLG",
         "District": "North Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 141.7517522,
+        "y": -5.464764949
     },
     {
         "Shape_Area": 1709323619,
@@ -3034,8 +3682,11 @@
         "Totpop2021_count": 41,
         "Totpop2021_sum": 15971,
         "LLG": "Onga/Waffa Rural",
+        "ADM3_EN_2": "Onga/Waffa Rural LLG",
         "District": "Markham District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.1788986,
+        "y": -6.619525532
     },
     {
         "Shape_Area": 6284671630,
@@ -3048,8 +3699,11 @@
         "Totpop2021_count": 66,
         "Totpop2021_sum": 15888,
         "LLG": "Oriomo-Bituri Rural LLG",
+        "ADM3_EN_2": "Oriomo-Bituri Rural LLG",
         "District": "South Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 142.8580911,
+        "y": -8.856204861
     },
     {
         "Shape_Area": 1602044753,
@@ -3062,8 +3716,11 @@
         "Totpop2021_count": 128,
         "Totpop2021_sum": 41507,
         "LLG": "Oro Bay Rural",
+        "ADM3_EN_2": "Oro Bay Rural LLG",
         "District": "Popondentta District",
-        "Province": "Northern (Oro)"
+        "Province": "Northern (Oro)",
+        "x": 148.3254842,
+        "y": -8.692747099
     },
     {
         "Shape_Area": 1945259687,
@@ -3076,8 +3733,11 @@
         "Totpop2021_count": 26,
         "Totpop2021_sum": 13699,
         "LLG": "Paiela/Hewa Rural",
+        "ADM3_EN_2": "Paiela/Hewa Rural LLG",
         "District": "Pogera-Paiela District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 142.8915345,
+        "y": -5.348737274
     },
     {
         "Shape_Area": 1010823020,
@@ -3090,8 +3750,11 @@
         "Totpop2021_count": 53,
         "Totpop2021_sum": 23184,
         "LLG": "Palmai Rural",
+        "ADM3_EN_2": "Palmai Rural LLG",
         "District": "Nuku District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 142.4459839,
+        "y": -3.528393879
     },
     {
         "Shape_Area": 575060712.3,
@@ -3104,8 +3767,11 @@
         "Totpop2021_count": 49,
         "Totpop2021_sum": 31417.66838,
         "LLG": "Pilikambi Rural",
+        "ADM3_EN_2": "Pilikambi Rural LLG",
         "District": "Laigap District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.5971373,
+        "y": -5.627533842
     },
     {
         "Shape_Area": 558853948.1,
@@ -3118,8 +3784,11 @@
         "Totpop2021_count": 19,
         "Totpop2021_sum": 8102,
         "LLG": "Pobuma",
+        "ADM3_EN_2": "Pobuma LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 146.8134465,
+        "y": -2.141609242
     },
     {
         "Shape_Area": 459558982.3,
@@ -3132,8 +3801,11 @@
         "Totpop2021_count": 19,
         "Totpop2021_sum": 8205,
         "LLG": "Pomutu/Kurti/Andra",
+        "ADM3_EN_2": "Pomutu/Kurti/Andra LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 146.9101139,
+        "y": -2.019506596
     },
     {
         "Shape_Area": 443849372.2,
@@ -3146,8 +3818,11 @@
         "Totpop2021_count": 92,
         "Totpop2021_sum": 42363,
         "LLG": "Popondetta Urban",
+        "ADM3_EN_2": "Popondetta Urban LLG",
         "District": "Popondentta District",
-        "Province": "Northern (Oro)"
+        "Province": "Northern (Oro)",
+        "x": 148.2559316,
+        "y": -8.818734699
     },
     {
         "Shape_Area": 536995887.9,
@@ -3160,8 +3835,11 @@
         "Totpop2021_count": 42,
         "Totpop2021_sum": 81121,
         "LLG": "Porgera Rural",
+        "ADM3_EN_2": "Porgera Rural LLG",
         "District": "Pogera-Paiela District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.1240391,
+        "y": -5.411845434
     },
     {
         "Shape_Area": 309045124.6,
@@ -3174,8 +3852,11 @@
         "Totpop2021_count": 246,
         "Totpop2021_sum": 94348,
         "LLG": "Poroma Rural",
+        "ADM3_EN_2": "Poroma Rural LLG",
         "District": "Nipa/Kutubu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.5906818,
+        "y": -6.337140309
     },
     {
         "Shape_Area": 11813227.65,
@@ -3188,8 +3869,11 @@
         "Totpop2021_count": 31,
         "Totpop2021_sum": 4960,
         "LLG": "Rabaul Urban",
+        "ADM3_EN_2": "Rabaul Urban LLG",
         "District": "Rabaul District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.1798687,
+        "y": -4.20299648
     },
     {
         "Shape_Area": 2177762583,
@@ -3202,8 +3886,11 @@
         "Totpop2021_count": 157,
         "Totpop2021_sum": 40048.5994,
         "LLG": "Rai Coast Rural",
+        "ADM3_EN_2": "Rai Coast Rural LLG",
         "District": "Rai Coast District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 146.4449212,
+        "y": -5.637349276
     },
     {
         "Shape_Area": 40271683.7,
@@ -3216,8 +3903,11 @@
         "Totpop2021_count": 21,
         "Totpop2021_sum": 23655,
         "LLG": "Raluana Rural",
+        "ADM3_EN_2": "Raluana Rural LLG",
         "District": "Kokopo District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.1914743,
+        "y": -4.324092409
     },
     {
         "Shape_Area": 131291547,
@@ -3230,8 +3920,11 @@
         "Totpop2021_count": 18,
         "Totpop2021_sum": 4086,
         "LLG": "Rapatona",
+        "ADM3_EN_2": "Rapatona LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 147.7927253,
+        "y": -2.251689109
     },
     {
         "Shape_Area": 1252153267,
@@ -3244,8 +3937,11 @@
         "Totpop2021_count": 62,
         "Totpop2021_sum": 22402,
         "LLG": "Rigo Central Rural",
+        "ADM3_EN_2": "Rigo Central Rural LLG",
         "District": "Rigo District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 147.6422752,
+        "y": -9.694508218
     },
     {
         "Shape_Area": 518628504.4,
@@ -3258,8 +3954,11 @@
         "Totpop2021_count": 30,
         "Totpop2021_sum": 26178,
         "LLG": "Rigo Coastal Rural",
+        "ADM3_EN_2": "Rigo Coastal Rural LLG",
         "District": "Rigo District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 147.6804688,
+        "y": -9.941157316
     },
     {
         "Shape_Area": 3243682442,
@@ -3272,8 +3971,11 @@
         "Totpop2021_count": 138,
         "Totpop2021_sum": 24142,
         "LLG": "Rigo Inland Rural",
+        "ADM3_EN_2": "Rigo Inland Rural LLG",
         "District": "Rigo District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 147.9387509,
+        "y": -9.665573435
     },
     {
         "Shape_Area": 5519079875,
@@ -3286,8 +3988,11 @@
         "Totpop2021_count": 56,
         "Totpop2021_sum": 9812.08605,
         "LLG": "Safia Rural",
+        "ADM3_EN_2": "Safia Rural LLG",
         "District": "Ijivitari District",
-        "Province": "Northern (Oro)"
+        "Province": "Northern (Oro)",
+        "x": 148.6662878,
+        "y": -9.537467353
     },
     {
         "Shape_Area": 1254328490,
@@ -3300,8 +4005,11 @@
         "Totpop2021_count": 55,
         "Totpop2021_sum": 17756,
         "LLG": "Salamaua Rural",
+        "ADM3_EN_2": "Salamaua Rural LLG",
         "District": "Huon District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.9771504,
+        "y": -7.18582458
     },
     {
         "Shape_Area": 209860824.1,
@@ -3314,8 +4022,11 @@
         "Totpop2021_count": 56,
         "Totpop2021_sum": 19570,
         "LLG": "Salt Rural",
+        "ADM3_EN_2": "Salt Rural LLG",
         "District": "Karimui/Nomane District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.9786285,
+        "y": -6.277046615
     },
     {
         "Shape_Area": 1338078296,
@@ -3328,8 +4039,11 @@
         "Totpop2021_count": 41,
         "Totpop2021_sum": 15734,
         "LLG": "Sausso Rural",
+        "ADM3_EN_2": "Sausso Rural LLG",
         "District": "Yangoru Saussia District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.5856925,
+        "y": -3.874054173
     },
     {
         "Shape_Area": 442990112.6,
@@ -3342,8 +4056,11 @@
         "Totpop2021_count": 42,
         "Totpop2021_sum": 30931,
         "LLG": "Selau/Suir",
+        "ADM3_EN_2": "Selau/Suir LLG",
         "District": "North Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 154.8339087,
+        "y": -5.574259299
     },
     {
         "Shape_Area": 306399077,
@@ -3356,8 +4073,11 @@
         "Totpop2021_count": 27,
         "Totpop2021_sum": 15910,
         "LLG": "Selepet Rural",
+        "ADM3_EN_2": "Selepet Rural LLG",
         "District": "Kabwum District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.1565763,
+        "y": -6.239477383
     },
     {
         "Shape_Area": 1817723268,
@@ -3370,8 +4090,11 @@
         "Totpop2021_count": 109,
         "Totpop2021_sum": 37895,
         "LLG": "Sentral Niu Ailan Rural",
+        "ADM3_EN_2": "Sentral Niu Ailan Rural LLG",
         "District": "Namatanai District",
-        "Province": "New Ireland"
+        "Province": "New Ireland",
+        "x": 151.8852069,
+        "y": -3.204992408
     },
     {
         "Shape_Area": 876446510,
@@ -3384,8 +4107,11 @@
         "Totpop2021_count": 63,
         "Totpop2021_sum": 24595,
         "LLG": "Sialum Rural",
+        "ADM3_EN_2": "Sialum Rural LLG",
         "District": "Tawae/Siassi District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.5619652,
+        "y": -6.171909636
     },
     {
         "Shape_Area": 202563136,
@@ -3398,8 +4124,11 @@
         "Totpop2021_count": 92,
         "Totpop2021_sum": 19564.09624,
         "LLG": "Siane Rural",
+        "ADM3_EN_2": "Siane Rural LLG",
         "District": "Chuave District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 145.2131286,
+        "y": -6.214296921
     },
     {
         "Shape_Area": 965557882.8,
@@ -3412,8 +4141,11 @@
         "Totpop2021_count": 44,
         "Totpop2021_sum": 10722,
         "LLG": "Siassi Rural",
+        "ADM3_EN_2": "Siassi Rural LLG",
         "District": "Tawae/Siassi District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.9139231,
+        "y": -5.611658034
     },
     {
         "Shape_Area": 584535367.6,
@@ -3426,8 +4158,11 @@
         "Totpop2021_count": 27,
         "Totpop2021_sum": 32448,
         "LLG": "Simbai Rural",
+        "ADM3_EN_2": "Simbai Rural LLG",
         "District": "Middle Ramu District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 144.5822096,
+        "y": -5.221218198
     },
     {
         "Shape_Area": 2436652290,
@@ -3440,8 +4175,11 @@
         "Totpop2021_count": 62,
         "Totpop2021_sum": 26662,
         "LLG": "Sinivit Rural",
+        "ADM3_EN_2": "Sinivit Rural LLG",
         "District": "Pomio District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.1267687,
+        "y": -4.734700475
     },
     {
         "Shape_Area": 731446634.7,
@@ -3454,8 +4192,11 @@
         "Totpop2021_count": 93,
         "Totpop2021_sum": 34249,
         "LLG": "Siwai",
+        "ADM3_EN_2": "Siwai LLG",
         "District": "South Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 155.4557285,
+        "y": -6.64447179
     },
     {
         "Shape_Area": 253865220.1,
@@ -3468,8 +4209,11 @@
         "Totpop2021_count": 73,
         "Totpop2021_sum": 86423,
         "LLG": "South Koroba Rural",
+        "ADM3_EN_2": "South Koroba Rural LLG",
         "District": "Koroba/Kopiago District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 142.7819334,
+        "y": -5.81050497
     },
     {
         "Shape_Area": 1706817227,
@@ -3482,8 +4226,11 @@
         "Totpop2021_count": 308,
         "Totpop2021_sum": 149869,
         "LLG": "South Waghi Rural",
+        "ADM3_EN_2": "South Waghi Rural LLG",
         "District": "Anglimp/South Waghi District",
-        "Province": "Jiwaka"
+        "Province": "Jiwaka",
+        "x": 144.5926618,
+        "y": -6.083216504
     },
     {
         "Shape_Area": 459772524,
@@ -3496,8 +4243,11 @@
         "Totpop2021_count": 60,
         "Totpop2021_sum": 34606,
         "LLG": "South Wosera Rural",
+        "ADM3_EN_2": "South Wosera Rural LLG",
         "District": "Wosera Gawi District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.008796,
+        "y": -3.837864892
     },
     {
         "Shape_Area": 1581789075,
@@ -3510,8 +4260,11 @@
         "Totpop2021_count": 32,
         "Totpop2021_sum": 25154,
         "LLG": "Star Mountains Rural LLG",
+        "ADM3_EN_2": "Star Mountains Rural LLG",
         "District": "North Fly District",
-        "Province": "Western"
+        "Province": "Western",
+        "x": 141.190324,
+        "y": -5.216310896
     },
     {
         "Shape_Area": 155168415,
@@ -3524,8 +4277,11 @@
         "Totpop2021_count": 77,
         "Totpop2021_sum": 24944,
         "LLG": "Suai Rural",
+        "ADM3_EN_2": "Suai Rural LLG",
         "District": "Sina Sina Yonggomugl District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.9916973,
+        "y": -6.132580903
     },
     {
         "Shape_Area": 1828784279,
@@ -3538,8 +4294,11 @@
         "Totpop2021_count": 36,
         "Totpop2021_sum": 27304,
         "LLG": "Suau Rural",
+        "ADM3_EN_2": "Suau Rural LLG",
         "District": "Alotau District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 150.062156,
+        "y": -10.46299985
     },
     {
         "Shape_Area": 1501533274,
@@ -3552,8 +4311,11 @@
         "Totpop2021_count": 124,
         "Totpop2021_sum": 54914,
         "LLG": "Sumgilbar Rural",
+        "ADM3_EN_2": "Sumgilbar Rural LLG",
         "District": "Sumkar District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.5518036,
+        "y": -4.785305339
     },
     {
         "Shape_Area": 80862237.52,
@@ -3566,8 +4328,11 @@
         "Totpop2021_count": 65,
         "Totpop2021_sum": 24732,
         "LLG": "Tabare Rural",
+        "ADM3_EN_2": "Tabare Rural LLG",
         "District": "Sina Sina Yonggomugl District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 145.0519805,
+        "y": -6.087863431
     },
     {
         "Shape_Area": 534954983.9,
@@ -3580,8 +4345,11 @@
         "Totpop2021_count": 24,
         "Totpop2021_sum": 46768,
         "LLG": "Tagali Rural",
+        "ADM3_EN_2": "Tagali Rural LLG",
         "District": "Tari/Pori District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 142.9507531,
+        "y": -5.725384267
     },
     {
         "Shape_Area": 2174546891,
@@ -3594,8 +4362,11 @@
         "Totpop2021_count": 50,
         "Totpop2021_sum": 33817,
         "LLG": "Talasea Rural",
+        "ADM3_EN_2": "Talasea Rural LLG",
         "District": "Talasea District",
-        "Province": "West New Britain"
+        "Province": "West New Britain",
+        "x": 149.9924972,
+        "y": -5.548267508
     },
     {
         "Shape_Area": 4355279397,
@@ -3608,8 +4379,11 @@
         "Totpop2021_count": 92,
         "Totpop2021_sum": 24884,
         "LLG": "Tamata Rural",
+        "ADM3_EN_2": "Tamata Rural LLG",
         "District": "Sohe District",
-        "Province": "Northern (Oro)"
+        "Province": "Northern (Oro)",
+        "x": 147.8083331,
+        "y": -8.332019606
     },
     {
         "Shape_Area": 174549850,
@@ -3622,8 +4396,11 @@
         "Totpop2021_count": 38,
         "Totpop2021_sum": 15271,
         "LLG": "Tanir Rural",
+        "ADM3_EN_2": "Tanir Rural LLG",
         "District": "Namatanai District",
-        "Province": "New Ireland"
+        "Province": "New Ireland",
+        "x": 153.489956,
+        "y": -3.827022806
     },
     {
         "Shape_Area": 1494920693,
@@ -3636,8 +4413,11 @@
         "Totpop2021_count": 69,
         "Totpop2021_sum": 19087,
         "LLG": "Tapini Rural",
+        "ADM3_EN_2": "Tapini Rural LLG",
         "District": "Goilala District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 147.0490215,
+        "y": -8.29298841
     },
     {
         "Shape_Area": 22272710.33,
@@ -3650,8 +4430,11 @@
         "Totpop2021_count": 16,
         "Totpop2021_sum": 94823,
         "LLG": "Tari Urban",
+        "ADM3_EN_2": "Tari Urban LLG",
         "District": "Tari/Pori District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 142.9412231,
+        "y": -5.851276312
     },
     {
         "Shape_Area": 268073581.2,
@@ -3664,8 +4447,11 @@
         "Totpop2021_count": 18,
         "Totpop2021_sum": 58304,
         "LLG": "Tebi Rural",
+        "ADM3_EN_2": "Tebi Rural LLG",
         "District": "Tari/Pori District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 143.0688658,
+        "y": -5.838877178
     },
     {
         "Shape_Area": 3833684837,
@@ -3678,8 +4464,11 @@
         "Totpop2021_count": 70,
         "Totpop2021_sum": 18436,
         "LLG": "Telefomin Rural",
+        "ADM3_EN_2": "Telefomin Rural LLG",
         "District": "Telefomin District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.6881494,
+        "y": -4.901534194
     },
     {
         "Shape_Area": 171801849.4,
@@ -3692,8 +4481,11 @@
         "Totpop2021_count": 13,
         "Totpop2021_sum": 3979,
         "LLG": "Tetidu",
+        "ADM3_EN_2": "Tetidu LLG",
         "District": "Manus District",
-        "Province": "Manus"
+        "Province": "Manus",
+        "x": 147.0564681,
+        "y": -2.122678348
     },
     {
         "Shape_Area": 1311256671,
@@ -3706,8 +4498,11 @@
         "Totpop2021_count": 92,
         "Totpop2021_sum": 38546,
         "LLG": "Tikana Rural",
+        "ADM3_EN_2": "Tikana Rural LLG",
         "District": "Kavieng District",
-        "Province": "New Ireland"
+        "Province": "New Ireland",
+        "x": 151.0796232,
+        "y": -2.84272419
     },
     {
         "Shape_Area": 630652731.7,
@@ -3720,8 +4515,11 @@
         "Totpop2021_count": 56,
         "Totpop2021_sum": 32581,
         "LLG": "Tinputz",
+        "ADM3_EN_2": "Tinputz LLG",
         "District": "North Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 154.9987373,
+        "y": -5.694549557
     },
     {
         "Shape_Area": 970335494.7,
@@ -3734,8 +4532,11 @@
         "Totpop2021_count": 51,
         "Totpop2021_sum": 10253,
         "LLG": "Torokina",
+        "ADM3_EN_2": "Torokina LLG",
         "District": "South Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 155.1867877,
+        "y": -6.306902138
     },
     {
         "Shape_Area": 1845023577,
@@ -3748,8 +4549,11 @@
         "Totpop2021_count": 85,
         "Totpop2021_sum": 30217,
         "LLG": "Transgogol Rural",
+        "ADM3_EN_2": "Transgogol Rural LLG",
         "District": "Madang District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.4470546,
+        "y": -5.142862195
     },
     {
         "Shape_Area": 468677452.3,
@@ -3762,8 +4566,11 @@
         "Totpop2021_count": 34,
         "Totpop2021_sum": 26494,
         "LLG": "Tsak Rural",
+        "ADM3_EN_2": "Tsak Rural LLG",
         "District": "Wapenamanda District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.8016077,
+        "y": -5.711663741
     },
     {
         "Shape_Area": 2506365909,
@@ -3776,8 +4583,11 @@
         "Totpop2021_count": 108,
         "Totpop2021_sum": 26167,
         "LLG": "Tufi Rural",
+        "ADM3_EN_2": "Tufi Rural LLG",
         "District": "Ijivitari District",
-        "Province": "Northern (Oro)"
+        "Province": "Northern (Oro)",
+        "x": 149.1215404,
+        "y": -9.364912794
     },
     {
         "Shape_Area": 10209115548,
@@ -3790,8 +4600,11 @@
         "Totpop2021_count": 86,
         "Totpop2021_sum": 19184,
         "LLG": "Tunap/Hustein",
+        "ADM3_EN_2": "Tunap/Hustein LLG",
         "District": "Ambunti/Drekikier District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 142.1754514,
+        "y": -4.48919823
     },
     {
         "Shape_Area": 774678220.7,
@@ -3804,8 +4617,11 @@
         "Totpop2021_count": 56,
         "Totpop2021_sum": 17991,
         "LLG": "Turubu Rural LLG",
+        "ADM3_EN_2": "Turubu Rural LLG",
         "District": "Wewak District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.8512935,
+        "y": -3.80076909
     },
     {
         "Shape_Area": 1665030789,
@@ -3818,8 +4634,11 @@
         "Totpop2021_count": 129,
         "Totpop2021_sum": 66894,
         "LLG": "Umi/Atzera Rural",
+        "ADM3_EN_2": "Umi/Atzera Rural LLG",
         "District": "Markham District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.2192076,
+        "y": -6.20653869
     },
     {
         "Shape_Area": 584605218.4,
@@ -3832,8 +4651,11 @@
         "Totpop2021_count": 33,
         "Totpop2021_sum": 6847,
         "LLG": "Unavi Rural",
+        "ADM3_EN_2": "Unavi Rural LLG",
         "District": "Lufa District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.1375896,
+        "y": -6.522024963
     },
     {
         "Shape_Area": 265544444.1,
@@ -3846,8 +4668,11 @@
         "Totpop2021_count": 115,
         "Totpop2021_sum": 33812,
         "LLG": "Unggai  Rural",
+        "ADM3_EN_2": "Unggai Rural LLG",
         "District": "Unggai/Benna District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.3218445,
+        "y": -6.191420338
     },
     {
         "Shape_Area": 260505646.4,
@@ -3860,8 +4685,11 @@
         "Totpop2021_count": 62,
         "Totpop2021_sum": 18334.95388,
         "LLG": "Upper Asaro Rural",
+        "ADM3_EN_2": "Upper Asaro Rural LLG",
         "District": "Daulo District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.2552807,
+        "y": -5.913160066
     },
     {
         "Shape_Area": 405633932.5,
@@ -3874,8 +4702,11 @@
         "Totpop2021_count": 157,
         "Totpop2021_sum": 37411.04149,
         "LLG": "Upper Bena Rural",
+        "ADM3_EN_2": "Upper Bena Rural LLG",
         "District": "Unggai/Benna District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.5728866,
+        "y": -6.031227735
     },
     {
         "Shape_Area": 549178927.3,
@@ -3888,8 +4719,11 @@
         "Totpop2021_count": 27,
         "Totpop2021_sum": 57299,
         "LLG": "Upper Mendi Rural",
+        "ADM3_EN_2": "Upper Mendi Rural LLG",
         "District": "Mendi/Munihu District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 143.7605082,
+        "y": -6.023014574
     },
     {
         "Shape_Area": 670925667.3,
@@ -3902,8 +4736,11 @@
         "Totpop2021_count": 88,
         "Totpop2021_sum": 35841.34957,
         "LLG": "Upper Wage",
+        "ADM3_EN_2": "Upper Wage LLG",
         "District": "Komo/Magarima District",
-        "Province": "Hela"
+        "Province": "Hela",
+        "x": 143.2452766,
+        "y": -5.894607575
     },
     {
         "Shape_Area": 226439313.6,
@@ -3916,8 +4753,11 @@
         "Totpop2021_count": 89,
         "Totpop2021_sum": 54701.79536,
         "LLG": "Upper/Lower Koronigl",
+        "ADM3_EN_2": "Upper/Lower Koronigl LLG",
         "District": "Kerowagi District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.8933099,
+        "y": -5.843870973
     },
     {
         "Shape_Area": 2830309620,
@@ -3930,8 +4770,11 @@
         "Totpop2021_count": 117,
         "Totpop2021_sum": 74459.75165,
         "LLG": "Usino Rural",
+        "ADM3_EN_2": "Usino Rural LLG",
         "District": "Usino Bundi District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 145.4233542,
+        "y": -5.583244518
     },
     {
         "Shape_Area": 10416707.25,
@@ -3944,8 +4787,11 @@
         "Totpop2021_count": 26,
         "Totpop2021_sum": 26495,
         "LLG": "Vanimo Urban",
+        "ADM3_EN_2": "Vanimo Urban LLG",
         "District": "Vanimo/Green River District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.308682,
+        "y": -2.696248321
     },
     {
         "Shape_Area": 165170445.1,
@@ -3958,8 +4804,11 @@
         "Totpop2021_count": 37,
         "Totpop2021_sum": 41836,
         "LLG": "Vunadidir/Toma Rural",
+        "ADM3_EN_2": "Vunadidir/Toma Rural LLG",
         "District": "Gazelle District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.1359736,
+        "y": -4.397923557
     },
     {
         "Shape_Area": 399785231.9,
@@ -3972,8 +4821,11 @@
         "Totpop2021_count": 106,
         "Totpop2021_sum": 110279,
         "LLG": "Wabag Rural",
+        "ADM3_EN_2": "Wabag Rural LLG",
         "District": "Wabag District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.6960552,
+        "y": -5.505120188
     },
     {
         "Shape_Area": 1103298.841,
@@ -3986,8 +4838,11 @@
         "Totpop2021_count": 13,
         "Totpop2021_sum": 7064,
         "LLG": "Wabag Urban",
+        "ADM3_EN_2": "Wabag Urban LLG",
         "District": "Wabag District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.72477,
+        "y": -5.495478248
     },
     {
         "Shape_Area": 1159291402,
@@ -4000,8 +4855,11 @@
         "Totpop2021_count": 116,
         "Totpop2021_sum": 47865,
         "LLG": "Wage Rural",
+        "ADM3_EN_2": "Wage Rural LLG",
         "District": "Kandep District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.2749908,
+        "y": -5.697080944
     },
     {
         "Shape_Area": 914617765,
@@ -4014,8 +4872,11 @@
         "Totpop2021_count": 80,
         "Totpop2021_sum": 57188,
         "LLG": "Wain-Erap Rural",
+        "ADM3_EN_2": "Wain-Erap Rural LLG",
         "District": "Nawae District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.7247422,
+        "y": -6.39460659
     },
     {
         "Shape_Area": 105457815.1,
@@ -4028,8 +4889,11 @@
         "Totpop2021_count": 77,
         "Totpop2021_sum": 62328,
         "LLG": "Waiye",
+        "ADM3_EN_2": "Waiye LLG",
         "District": "Kundiawa/Gembogl District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 144.9297492,
+        "y": -5.999892201
     },
     {
         "Shape_Area": 1159037362,
@@ -4042,8 +4906,11 @@
         "Totpop2021_count": 84,
         "Totpop2021_sum": 61104,
         "LLG": "Wakunai",
+        "ADM3_EN_2": "Wakunai LLG",
         "District": "Central Bougainville District",
-        "Province": "Bougainville"
+        "Province": "Bougainville",
+        "x": 155.1517958,
+        "y": -5.938706679
     },
     {
         "Shape_Area": 1965502331,
@@ -4056,8 +4923,11 @@
         "Totpop2021_count": 40,
         "Totpop2021_sum": 12835,
         "LLG": "Walsa Rural",
+        "ADM3_EN_2": "Walsa Rural LLG",
         "District": "Vanimo/Green River District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.2853615,
+        "y": -3.275106808
     },
     {
         "Shape_Area": 2685258551,
@@ -4070,8 +4940,11 @@
         "Totpop2021_count": 135,
         "Totpop2021_sum": 137824,
         "LLG": "Wampar Rural",
+        "ADM3_EN_2": "Wampar Rural LLG",
         "District": "Huon District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.5779813,
+        "y": -6.681923615
     },
     {
         "Shape_Area": 1113722899,
@@ -4084,8 +4957,11 @@
         "Totpop2021_count": 103,
         "Totpop2021_sum": 26895,
         "LLG": "Wantoat/Leron Rural",
+        "ADM3_EN_2": "Wantoat/Leron Rural LLG",
         "District": "Markham District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.4882161,
+        "y": -6.187788532
     },
     {
         "Shape_Area": 546063427.5,
@@ -4098,8 +4974,11 @@
         "Totpop2021_count": 74,
         "Totpop2021_sum": 52178,
         "LLG": "Wapenamanda Rural",
+        "ADM3_EN_2": "Wapenamanda Rural LLG",
         "District": "Wapenamanda District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 143.9363205,
+        "y": -5.634738114
     },
     {
         "Shape_Area": 735913880.6,
@@ -4112,8 +4991,11 @@
         "Totpop2021_count": 21,
         "Totpop2021_sum": 7368.53728,
         "LLG": "Wapi-Yengis Rural",
+        "ADM3_EN_2": "Wapi-Yengis Rural LLG",
         "District": "Kompiam District",
-        "Province": "Enga"
+        "Province": "Enga",
+        "x": 144.0546811,
+        "y": -5.167356395
     },
     {
         "Shape_Area": 593535890.2,
@@ -4126,8 +5008,11 @@
         "Totpop2021_count": 49,
         "Totpop2021_sum": 33073,
         "LLG": "Wapi Rural",
+        "ADM3_EN_2": "Wapi Rural LLG",
         "District": "Menyamya District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.10838,
+        "y": -7.178962129
     },
     {
         "Shape_Area": 3170513348,
@@ -4140,8 +5025,11 @@
         "Totpop2021_count": 60,
         "Totpop2021_sum": 17276,
         "LLG": "Waria Rural",
+        "ADM3_EN_2": "Waria Rural LLG",
         "District": "Wau-Waria District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.0882512,
+        "y": -7.796237444
     },
     {
         "Shape_Area": 815458599.1,
@@ -4154,8 +5042,11 @@
         "Totpop2021_count": 46,
         "Totpop2021_sum": 22735,
         "LLG": "Wasu Rural",
+        "ADM3_EN_2": "Wasu Rural LLG",
         "District": "Tawae/Siassi District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.0906937,
+        "y": -5.976642106
     },
     {
         "Shape_Area": 168106557.9,
@@ -4168,8 +5059,11 @@
         "Totpop2021_count": 75,
         "Totpop2021_sum": 17256.8306,
         "LLG": "Watabung Rural",
+        "ADM3_EN_2": "Watabung Rural LLG",
         "District": "Daulo District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.1841565,
+        "y": -6.060720775
     },
     {
         "Shape_Area": 13166975.28,
@@ -4182,8 +5076,11 @@
         "Totpop2021_count": 7,
         "Totpop2021_sum": 3682,
         "LLG": "Watom Island Rual",
+        "ADM3_EN_2": "Watom Island Rual LLG",
         "District": "Rabaul District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 152.0704526,
+        "y": -4.109338936
     },
     {
         "Shape_Area": 1358079354,
@@ -4196,8 +5093,11 @@
         "Totpop2021_count": 58,
         "Totpop2021_sum": 37931,
         "LLG": "Watut Rural",
+        "ADM3_EN_2": "Watut Rural LLG",
         "District": "Bulolo District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.5424522,
+        "y": -7.234863725
     },
     {
         "Shape_Area": 2346922135,
@@ -4210,8 +5110,11 @@
         "Totpop2021_count": 121,
         "Totpop2021_sum": 48597,
         "LLG": "Wau Rural",
+        "ADM3_EN_2": "Wau Rural LLG",
         "District": "Wau-Waria District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.7687283,
+        "y": -7.473080922
     },
     {
         "Shape_Area": 17821820.74,
@@ -4224,8 +5127,11 @@
         "Totpop2021_count": 45,
         "Totpop2021_sum": 21028,
         "LLG": "Wau/Bulolo Urban",
+        "ADM3_EN_2": "Wau/Bulolo Urban LLG",
         "District": "Bulolo District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.6656294,
+        "y": -7.245095584
     },
     {
         "Shape_Area": 1616084449,
@@ -4238,8 +5144,11 @@
         "Totpop2021_count": 63,
         "Totpop2021_sum": 20834,
         "LLG": "Weraura Rural",
+        "ADM3_EN_2": "Weraura Rural LLG",
         "District": "Alotau District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 149.8675047,
+        "y": -10.09507211
     },
     {
         "Shape_Area": 1912805979,
@@ -4252,8 +5161,11 @@
         "Totpop2021_count": 31,
         "Totpop2021_sum": 28689,
         "LLG": "West Aitape Rural",
+        "ADM3_EN_2": "West Aitape Rural LLG",
         "District": "Aitape/Lumi District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.9337988,
+        "y": -3.158211245
     },
     {
         "Shape_Area": 739710026.9,
@@ -4266,8 +5178,11 @@
         "Totpop2021_count": 26,
         "Totpop2021_sum": 38891,
         "LLG": "West Ferguson Rural",
+        "ADM3_EN_2": "West Ferguson Rural LLG",
         "District": "Esa'ala District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 150.5671919,
+        "y": -9.49993575
     },
     {
         "Shape_Area": 11044560478,
@@ -4280,8 +5195,11 @@
         "Totpop2021_count": 43,
         "Totpop2021_sum": 15699,
         "LLG": "West Kikori Rural",
+        "ADM3_EN_2": "West Kikori Rural LLG",
         "District": "Kikori District",
-        "Province": "Gulf Province"
+        "Province": "Gulf Province",
+        "x": 143.741263,
+        "y": -7.252579999
     },
     {
         "Shape_Area": 846020353.7,
@@ -4294,8 +5212,11 @@
         "Totpop2021_count": 95,
         "Totpop2021_sum": 19192.0737,
         "LLG": "West Okapa Rural",
+        "ADM3_EN_2": "West Okapa Rural LLG",
         "District": "Okapa District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.4057807,
+        "y": -6.611506165
     },
     {
         "Shape_Area": 1734296355,
@@ -4308,8 +5229,11 @@
         "Totpop2021_count": 85,
         "Totpop2021_sum": 17578,
         "LLG": "West Pomio/Mamusi Rural",
+        "ADM3_EN_2": "West Pomio/Mamusi Rural LLG",
         "District": "Pomio District",
-        "Province": "East New Britain"
+        "Province": "East New Britain",
+        "x": 151.1737652,
+        "y": -5.726685246
     },
     {
         "Shape_Area": 951638327.3,
@@ -4322,8 +5246,11 @@
         "Totpop2021_count": 56,
         "Totpop2021_sum": 17253,
         "LLG": "West Wapei Rural",
+        "ADM3_EN_2": "West Wapei Rural LLG",
         "District": "Aitape/Lumi District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.9150378,
+        "y": -3.408851035
     },
     {
         "Shape_Area": 219147160.4,
@@ -4336,8 +5263,11 @@
         "Totpop2021_count": 41,
         "Totpop2021_sum": 21996,
         "LLG": "West Yangoru Rural",
+        "ADM3_EN_2": "West Yangoru Rural LLG",
         "District": "Yangoru Saussia District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.2205463,
+        "y": -3.625235156
     },
     {
         "Shape_Area": 159969976,
@@ -4350,8 +5280,11 @@
         "Totpop2021_count": 59,
         "Totpop2021_sum": 13823,
         "LLG": "Wewak Islands Rural",
+        "ADM3_EN_2": "Wewak Islands Rural LLG",
         "District": "Wewak District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.7850534,
+        "y": -3.346267742
     },
     {
         "Shape_Area": 392569197.8,
@@ -4364,8 +5297,11 @@
         "Totpop2021_count": 51,
         "Totpop2021_sum": 26922,
         "LLG": "Wewak Rural LLG",
+        "ADM3_EN_2": "Wewak Rural LLG",
         "District": "Wewak District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.5985146,
+        "y": -3.608708731
     },
     {
         "Shape_Area": 19355255.45,
@@ -4378,8 +5314,11 @@
         "Totpop2021_count": 74,
         "Totpop2021_sum": 52094,
         "LLG": "Wewak Urban",
+        "ADM3_EN_2": "Wewak Urban LLG",
         "District": "Wewak District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.6491925,
+        "y": -3.575487949
     },
     {
         "Shape_Area": 943242369.2,
@@ -4392,8 +5331,11 @@
         "Totpop2021_count": 134,
         "Totpop2021_sum": 36876,
         "LLG": "Wiru Rural",
+        "ADM3_EN_2": "Wiru Rural LLG",
         "District": "Ialibu/Pangia District",
-        "Province": "Southern Highlands"
+        "Province": "Southern Highlands",
+        "x": 144.3205938,
+        "y": -6.476165872
     },
     {
         "Shape_Area": 3423717504,
@@ -4406,8 +5348,11 @@
         "Totpop2021_count": 62,
         "Totpop2021_sum": 32037,
         "LLG": "Woitape Rural",
+        "ADM3_EN_2": "Woitape Rural LLG",
         "District": "Goilala District",
-        "Province": "Central"
+        "Province": "Central",
+        "x": 147.268985,
+        "y": -8.622654531
     },
     {
         "Shape_Area": 695869248.2,
@@ -4420,8 +5365,11 @@
         "Totpop2021_count": 57,
         "Totpop2021_sum": 21074.81007,
         "LLG": "Yabim Mape Rural",
+        "ADM3_EN_2": "Yabim Mape Rural LLG",
         "District": "Finschafen District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 147.6875434,
+        "y": -6.592613855
     },
     {
         "Shape_Area": 280330204.9,
@@ -4434,8 +5382,11 @@
         "Totpop2021_count": 84,
         "Totpop2021_sum": 30562.77444,
         "LLG": "Yagaria Rural",
+        "ADM3_EN_2": "Yagaria Rural LLG",
         "District": "Lufa District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.4312228,
+        "y": -6.332903709
     },
     {
         "Shape_Area": 1248659377,
@@ -4448,8 +5399,11 @@
         "Totpop2021_count": 75,
         "Totpop2021_sum": 101016,
         "LLG": "Yaleyemba Rural",
+        "ADM3_EN_2": "Yaleyemba Rural LLG",
         "District": "Samarai-Murua District",
-        "Province": "Milne Bay Province"
+        "Province": "Milne Bay Province",
+        "x": 153.5962794,
+        "y": -11.44015799
     },
     {
         "Shape_Area": 336379640.3,
@@ -4462,8 +5416,11 @@
         "Totpop2021_count": 38,
         "Totpop2021_sum": 25671,
         "LLG": "Yamil/Tamaui Rural",
+        "ADM3_EN_2": "Yamil/Tamaui Rural LLG",
         "District": "Maprik District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.1219362,
+        "y": -3.68421168
     },
     {
         "Shape_Area": 754690024.4,
@@ -4476,8 +5433,11 @@
         "Totpop2021_count": 57,
         "Totpop2021_sum": 30146,
         "LLG": "Yangkok Rural",
+        "ADM3_EN_2": "Yangkok Rural LLG",
         "District": "Nuku District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 142.1837928,
+        "y": -3.568711056
     },
     {
         "Shape_Area": 4139792577,
@@ -4490,8 +5450,11 @@
         "Totpop2021_count": 42,
         "Totpop2021_sum": 8664,
         "LLG": "Yapsie Rural",
+        "ADM3_EN_2": "Yapsie Rural LLG",
         "District": "Telefomin District",
-        "Province": "West Sepik (Sandaun)"
+        "Province": "West Sepik (Sandaun)",
+        "x": 141.1952333,
+        "y": -4.641263349
     },
     {
         "Shape_Area": 2237436780,
@@ -4504,8 +5467,11 @@
         "Totpop2021_count": 125,
         "Totpop2021_sum": 65892,
         "LLG": "Yawar Rural",
+        "ADM3_EN_2": "Yawar Rural LLG",
         "District": "Bogia District",
-        "Province": "Madang"
+        "Province": "Madang",
+        "x": 144.7508778,
+        "y": -4.320044505
     },
     {
         "Shape_Area": 2120768085,
@@ -4518,8 +5484,11 @@
         "Totpop2021_count": 126,
         "Totpop2021_sum": 10574,
         "LLG": "Yelia Rural",
+        "ADM3_EN_2": "Yelia Rural LLG",
         "District": "Obura/Wonenara District",
-        "Province": "Eastern Highlands"
+        "Province": "Eastern Highlands",
+        "x": 145.7392127,
+        "y": -6.910912326
     },
     {
         "Shape_Area": 87720493.6,
@@ -4532,8 +5501,11 @@
         "Totpop2021_count": 58,
         "Totpop2021_sum": 33759,
         "LLG": "Yonggomugl Rural",
+        "ADM3_EN_2": "Yonggomugl Rural LLG",
         "District": "Sina Sina Yonggomugl District",
-        "Province": "Chimbu (Simbu)"
+        "Province": "Chimbu (Simbu)",
+        "x": 145.0385181,
+        "y": -6.010336632
     },
     {
         "Shape_Area": 2336997107,
@@ -4546,8 +5518,11 @@
         "Totpop2021_count": 35,
         "Totpop2021_sum": 18187,
         "LLG": "Yuat Rural",
+        "ADM3_EN_2": "Yuat Rural LLG",
         "District": "Angoram District",
-        "Province": "East Sepik"
+        "Province": "East Sepik",
+        "x": 143.8560523,
+        "y": -4.657636786
     },
     {
         "Shape_Area": 1297093235,
@@ -4560,7 +5535,10 @@
         "Totpop2021_count": 37,
         "Totpop2021_sum": 16490,
         "LLG": "Yus Rural",
+        "ADM3_EN_2": "Yus Rural LLG",
         "District": "Kabwum District",
-        "Province": "Morobe"
+        "Province": "Morobe",
+        "x": 146.7408083,
+        "y": -6.073520101
     }
 ]

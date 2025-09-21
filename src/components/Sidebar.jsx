@@ -1,9 +1,12 @@
-import React, { useMemo, useState } from 'react'
+import React, { act, useMemo, useState } from 'react'
 
 import { Mobile, Broadcast } from '../constants';
 import LLGData from "../assets/boundary_mapping.json";
 
-export default function Sidebar({ isOpen, sheetData, setIsOpen, activeTab, setActiveTab, mapState, boundaryMapping, boundaryMappingDist, activeCoverages }) {
+export default function Sidebar({ 
+    isOpen, sheetData, setIsOpen, activeTab, setActiveTab, mapState, boundaryMapping, boundaryMappingDist, 
+    activeCoverages, nationalCoverage
+}) {
     const getClassName = (tab) => {
         let tabClassName = activeTab == tab ? "text-white bg-[#2c75d6] active" : "hover:text-gray-600 hover:bg-gray-50";
         tabClassName += " inline-block p-2";
@@ -65,22 +68,50 @@ export default function Sidebar({ isOpen, sheetData, setIsOpen, activeTab, setAc
         if(activeDistrict) {
             let distName = activeDistrict.properties.Name;
             let distLLgs = boundaryMappingDist[distName] ? boundaryMappingDist[distName]['llg'] : [];
-            data = sheetData[sheetName].filter(item => distLLgs.includes(item['LLGNAME']));
+            // console.log(distLLgs);
+            data = distLLgs.map(item => {
+                let entry = sheetData[sheetName].find(info => info['LLGNAME'] == item);
+                if(!entry) {
+                    return {
+                        "LLGNAME": item,
+                        "Area": 0,
+                        "Totpop2021_sum": 0
+                    }
+                }
+
+                return {...entry};
+            });
+
         } else if(activeProvince) {
             // return sheetData[sheetName].filter(item => item['']);
             let provName = activeProvince.properties.Name;
             let provDists = boundaryMapping[provName] ? boundaryMapping[provName]['Dist'] : [];
-           
-            data = sheetData[sheetName].filter(item => provDists.includes(item['DISTNAME']));
-        }
+            
+            
+            data = provDists.map(dist => {
+                let entry = sheetData[sheetName].find(info => info['DISTNAME'] == dist);
+                if(!entry) {
+                    return {
+                        "DISTNAME": dist,
+                        "Area": 0,
+                        "Totpop2021_sum": 0
+                    }
+                }
 
-        
+                return {...entry};
+            });
+
+            // sheetData[sheetName].filter(item => provDists.includes(item['DISTNAME']));
+        }
 
         coveragesData[sheetName] = data;
     });
 
     // console.log(coveragesData);
     // console.log(sheetData);
+    // console.log(boundaryMappingDist[activeDistrict?.properties.Name]);
+
+    // console.log("National Coverage", nationalCoverage);
 
     return (    
         <div className={(isOpen ? 'right-0' : 'r-[-35vw] top-0') + " overflow-y-auto absolute h-full max-h-[calc(100vh-80px)] w-[35vw] bg-white" }>
@@ -91,16 +122,60 @@ export default function Sidebar({ isOpen, sheetData, setIsOpen, activeTab, setAc
 
             <div className="tabs w-full">
                 <ul className="flex flex-wrap text-sm font-medium text-center text-gray-500 border-b border-gray-200">
-                    <li className="me-2" onClick={() => setActiveTab("Mobile")}>
+                    <li className="me-2 mx-0" onClick={() => setActiveTab("Mobile")}>
                         <a href="#" aria-current="page" className={getClassName("Mobile")} >Mobile</a>
                     </li>
-                    <li className="me-2" onClick={() => setActiveTab("Broadcast")}>
+                    <li className="me-2 mx-0" onClick={() => setActiveTab("Broadcast")}>
                         <a href="#" className={getClassName("Broadcast")} >Broadcast</a>
                     </li>
 
                   
                 </ul>
             </div>
+
+            {
+                !activeProvince ? (
+                    <div className="p-4 text-black border-b border-gray-200">
+                        <h2 className='font-bold text-lg mb-2'>National Coverage</h2>
+                        <div className="flex gap-x-4 w-full">
+
+                        
+                            {
+                            Object.keys(nationalCoverage).map(coverages => {
+                                let coverageData = nationalCoverage[coverages];
+                                return (
+                                    <div className="mb-4 flex-1" key={coverages}>
+                                        <h3 className='font-semibold mb-1 uppercase bg-gray-300'>{coverages}</h3>
+
+                                        { 
+                                            Object.keys(coverageData).map(coverage => (
+                                                <div className="mb-4 text-left" key={coverage}>
+                                                    <h3 className='font-semibold mb-1 capitalize'> {coverage}</h3>  
+                                                    <p className='text-sm flex justify-between bg-gray-50 p-1'>
+                                                        Area Coverage: 
+                                                        <span className='font-semibold'>
+                                                            {coverageData[coverage] ? coverageData[coverage].areaCoverage : "0"} %
+                                                        </span>
+                                                    </p>
+
+                                                    <p className='text-sm flex justify-between bg-gray-50 p-1 my-1'>
+                                                        Population Coverage: 
+                                                        <span className='font-semibold'>
+                                                            {coverageData[coverage] ? coverageData[coverage].popCoverage : "0"} %
+                                                        </span>
+                                                    </p>
+                                                </div>
+                                            )) 
+                                        }
+                                    </div>
+                                )
+                            })}
+
+                        </div>
+                        
+                    </div>
+                ) : null
+            }
 
             <div className="body text-black p-4">
                 <div className="flex text-lg p-2 font-semibold my-1 mb-2">
@@ -109,6 +184,9 @@ export default function Sidebar({ isOpen, sheetData, setIsOpen, activeTab, setAc
                 </div>
                 
                 
+                {!activeProvince ? (
+                    <p className='mb-4 text-lg'>Showing data for all provinces</p>
+                ) : null}
 
                 {activeCoverages.map(coverage => (
                     <div className="relative overflow-y-auto max-h-[80vh]" key={coverage}>

@@ -44,6 +44,37 @@ const CoverageMapping = (values, isProvince) => {
   return mappedObject;
 }
 
+const getSum = (data, key) => {
+  return data.reduce((a, b) => {
+    a += b[key] || 0;
+    return a;
+  }, 0);
+}
+
+const getOverallCoverage = (data, coverages, area, population) => {
+  let overall = {};
+  coverages.forEach(coverage => {
+    let totalPop = data[`${coverage}_Prov`].reduce((a, b) => {
+      a += b['Totpop2021_sum'] || 0;
+      return a;
+    }, 0);
+
+    let totalArea = data[`${coverage}_Prov`].reduce((a, b) => {
+      a += b['Area'] || 0;
+      return a;
+    }, 0);
+
+    overall[coverage] = {
+      population: totalPop,
+      area: totalArea,
+      popCoverage: (totalPop/population * 100).toFixed(2),
+      areaCoverage: (totalArea/area * 100).toFixed(2)
+    };
+
+  });
+
+  return overall;
+}
 
 
 function App() {
@@ -57,6 +88,7 @@ function App() {
     districtLlg:[],
     activeCoverages:[...Object.keys(Coverage[activeTab])],
     sheetData:{},
+    nationalCoverage:{},
     mapState:{
       activeBoundary:'Prov',
       hoverInfo:null,
@@ -79,7 +111,14 @@ function App() {
       const sheets = processWorkbook(workbook);
       console.log(sheets);
 
-      setState(prevState => ({ ...prevState, sheetData:sheets }));
+      
+      const area = getSum(BoundaryMapping, 'Shape_Area');
+      const population = getSum(BoundaryMapping, 'Totpop2021_sum');
+
+      let overall = getOverallCoverage(sheets, Object.keys(Coverage['Mobile']), area, population);
+      let overallBroadcast = getOverallCoverage(sheets, Object.keys(Coverage['Broadcast']), area, population);
+
+      setState(prevState => ({ ...prevState, sheetData:sheets, nationalCoverage:{ mobile:overall, broadcast:overallBroadcast} }));
 
     } catch (error) {
      console.log(error); 
@@ -154,6 +193,7 @@ function App() {
           boundaryMappingDist={districtMapping}
           activeCoverages={state.activeCoverages}
           sheetData={state.sheetData}
+          nationalCoverage={state.nationalCoverage}
         />
       </div>
       
