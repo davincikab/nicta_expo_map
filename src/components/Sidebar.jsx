@@ -68,14 +68,18 @@ export default function Sidebar({
         if(activeDistrict) {
             let distName = activeDistrict.properties.Name;
             let distLLgs = boundaryMappingDist[distName] ? boundaryMappingDist[distName]['llg'] : [];
-            // console.log(distLLgs);
             data = distLLgs.map(item => {
                 let entry = sheetData[sheetName].find(info => info['LLGNAME'] == item);
+
+                if(item.includes("Moresby")) {
+                    entry = sheetData[sheetName.replace("llg", "Dist")].find(info => info['DISTNAME'] == item);
+                }
+                
                 if(!entry) {
                     return {
                         "LLGNAME": item,
-                        "Area": 0,
-                        "Totpop2021_sum": 0
+                        "Area": item.includes("Moresby") ? 100 : 0,
+                        "Totpop2021_sum": item.includes("Moresby") ? 100 : 0,
                     }
                 }
 
@@ -107,11 +111,6 @@ export default function Sidebar({
         coveragesData[sheetName] = data;
     });
 
-    // console.log(coveragesData);
-    // console.log(sheetData);
-    // console.log(boundaryMappingDist[activeDistrict?.properties.Name]);
-
-    // console.log("National Coverage", nationalCoverage);
 
     return (    
         <div className={(isOpen ? 'right-0' : 'r-[-35vw] top-0') + " overflow-y-auto absolute h-full max-h-[calc(100vh-80px)] w-[35vw] bg-white" }>
@@ -140,7 +139,7 @@ export default function Sidebar({
                         <div className="flex gap-x-4 w-full">
 
                         
-                            {
+                        {
                             Object.keys(nationalCoverage).map(coverages => {
                                 let coverageData = nationalCoverage[coverages];
                                 return (
@@ -169,7 +168,8 @@ export default function Sidebar({
                                         }
                                     </div>
                                 )
-                            })}
+                            })
+                        }
 
                         </div>
                         

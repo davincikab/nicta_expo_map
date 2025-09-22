@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Map, { Layer, Source } from 'react-map-gl/mapbox';
 import * as mapbox from 'mapbox-gl';
 import 'mapbox-gl/dist/mapbox-gl.css';
-import projects from "../assets/projects.json";
+import projects from "../assets/projects_data.json";
 import Autocomplete from './AutoComplete';
 
 const mapboxAccessToken = "pk.eyJ1IjoiZGF1ZGk5NyIsImEiOiJjanJtY3B1bjYwZ3F2NGFvOXZ1a29iMmp6In0.9ZdvuGInodgDk7cv-KlujA";
@@ -23,7 +23,11 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
     
     const projectNames = useMemo(() => {
         return [
-        ...new Set(projects.features.map(project => project.properties.layer))
+        ...new Set(projects.features.map(project => project.properties.layer)),
+        'FBB_All_Approved',
+        'FBB_50x50',
+        'Radio_BC_50x50',
+        'MBB_GF_50x50'
         ];
     }, []);
 
@@ -51,7 +55,8 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
         activeProvince:null,
         activeDistrict:null,
         activeCoverages:[...Object.keys(CoverageData[activeTab])],
-        activeProjects:[...projectNames]
+        activeProjects:[...projectNames],
+        showProjects:true
     });
 
     useEffect(()=> {
@@ -186,7 +191,14 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
         setState(prevState => ({ ...prevState, activeProjects: value == "View All" ? [...projectNames] : [value] }));
     }
 
-    const { activeBoundary, activeLevel, hoverInfo, activeProvince, activeDistrict, clickedFeature } = state;
+    const toggleProjects = (e) => {
+        console.log(e);
+        const { checked } = e.target;
+        setState(prevState => ({...prevState, showProjects:checked}))
+
+    }
+
+    const { activeBoundary, activeLevel, hoverInfo, activeProvince, activeDistrict, clickedFeature, showProjects } = state;
     // console.log(hoverInfo);
    
     const regions = {
@@ -422,7 +434,10 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
 
                 
                 <div className="projects-list text-black mt-4 overflow-y-auto text-left">
-                    <div className="">Projects</div>
+                    <div className="flex">
+                        <input type="checkbox" onClick={toggleProjects} checked={showProjects} id='projects'/>
+                        <label htmlFor="projects" className='m-1'>Projects</label>
+                    </div>
 
                     <select onChange={onChange} className="text-sm px-2 py-1 border border-gray-200 rounded-md focus:outline-none w-full">
                         <option value="View All">View All</option>
@@ -452,7 +467,7 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
                 onMouseMove={onHover}
                 onClick={onClick}
             >
-                <Source type='geojson' data={projects} > 
+                { showProjects && <Source type='geojson' data={projects} > 
                     <Layer 
                         type='circle'   
                         id="projects-layer" 
@@ -465,7 +480,7 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
                         }} 
                         filter={projectsFilter}
                     />
-                </Source>
+                </Source> }
 
                 {
                     Object.keys(CoverageData[activeTab]).map(entry => {
