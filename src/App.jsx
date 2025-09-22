@@ -54,12 +54,12 @@ const getSum = (data, key) => {
 const getOverallCoverage = (data, coverages, area, population) => {
   let overall = {};
   coverages.forEach(coverage => {
-    let totalPop = data[`${coverage}_Prov`].reduce((a, b) => {
+    let totalPop = data[`${coverage}_llg`].reduce((a, b) => {
       a += b['Totpop2021_sum'] || 0;
       return a;
     }, 0);
 
-    let totalArea = data[`${coverage}_Prov`].reduce((a, b) => {
+    let totalArea = data[`${coverage}_llg`].reduce((a, b) => {
       a += b['Area'] || 0;
       return a;
     }, 0);

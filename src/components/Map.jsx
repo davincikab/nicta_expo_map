@@ -179,10 +179,13 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
             activeProvince:null,
             activeDistrict:null,
             activeCoverages:[...Object.keys(CoverageData[activeTab])],
-            activeProjects:[...projectNames]
+            activeProjects:[...projectNames],
+            showProjects:true
         }
+
         setState({...defaultState});
         updateMapState({...defaultState});
+
         mapRef.current.flyTo({ center:[144.22, -6.4], zoom:5.5})
     }
 
@@ -254,7 +257,6 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
         return llgs.length ? ['in', 'Name', ...llgs] : ["!=", "Name", ""]
     }, [llgs]);
 
-
     useEffect(() => {
         if(mapRef.current) {
             if(!mapRef.current.loaded()) return;
@@ -268,6 +270,8 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
 
             mapRef.current.moveLayer("llg-layer");
             mapRef.current.moveLayer("llg-layer-line");
+
+            mapRef.current.moveLayer("labels");
 
         }
     }, [filter, clickedFeature, districtsFilter, activeLevel ])
@@ -482,6 +486,24 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
                     />
                 </Source> }
 
+                { (!activeDistrict && activeProvince) && <Source 
+                    id='names' 
+                    type='geojson' 
+                    data={ './district_centroids.geojson' }
+                >
+                    <LabelLayer source={'names'}
+                     />
+                </Source> }
+
+                { activeDistrict && <Source 
+                    id='names-llg' 
+                    type='geojson' 
+                    data={'./centroids_names.geojson' }
+                >
+                    <LabelLayer source='names-llg'
+                     />
+                </Source> }
+
                 {
                     Object.keys(CoverageData[activeTab]).map(entry => {
                         let url = `./Coverage/${activeTab}/${entry}/${entry}_Prov.geojson`;
@@ -537,6 +559,34 @@ export default function MapComponent({ isOpen, mapState, updateMapState, activeT
             
             </Map>
         </div>
+    )
+}
+
+const LabelLayer = ({ source }) => {
+    return (
+        <Layer 
+            type='symbol'
+            id='labels'
+            source={source}
+            paint={{
+                'text-color':'#000',
+                'text-halo-width':1,
+                'text-halo-color':'#ddd',
+                'text-halo-blur':2
+            }}
+            layout={{
+                'text-field': !source.includes("llg") ? ['get', 'DISTNAME'] : ['get', 'LLG'],
+                'text-size':[
+                    'interpolate',
+                    ['linear'],
+                    ['zoom'],
+                    0,
+                    1,
+                    22,
+                    30
+                ]
+            }}
+        />
     )
 }
 

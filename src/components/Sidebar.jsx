@@ -78,8 +78,8 @@ export default function Sidebar({
                 if(!entry) {
                     return {
                         "LLGNAME": item,
-                        "Area": item.includes("Moresby") ? 100 : 0,
-                        "Totpop2021_sum": item.includes("Moresby") ? 100 : 0,
+                        "Area":  0,
+                        "Totpop2021_sum": 0,
                     }
                 }
 

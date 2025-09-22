@@ -121,8 +121,9 @@ const Autocomplete = ({
 
   const handleSelect = (item) => {
     onSelect(item, (item.name || query));
-    setIsDropdownOpen(false);
+    
     setQuery(item[item.fieldName] || query);
+    setIsDropdownOpen(false);
   };
   
   const handleViewAll = () => {
